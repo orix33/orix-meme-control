@@ -49709,5 +49709,91 @@
     "socials": {
       "erreichbar": false
     }
+  },
+  "9DMLdHVxDUHEfhpC3K4Y8EKBmKerKcq1GUNuLM3QARAj": {
+    "mint": "9DMLdHVxDUHEfhpC3K4Y8EKBmKerKcq1GUNuLM3QARAj",
+    "_ts": 1795902009.11145,
+    "abgerufen": "2026-11-28T21:40:09.111450+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
+  },
+  "3ZZMrZoZuJ8jtZpYLC4jPc5HCyxhnKtKrsPHC1PeS8rm": {
+    "mint": "3ZZMrZoZuJ8jtZpYLC4jPc5HCyxhnKtKrsPHC1PeS8rm",
+    "_ts": 1795902020.744977,
+    "abgerufen": "2026-11-28T21:40:20.744980+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
+  },
+  "BupEH9EZeiNFfvmJF6rVGtS1pbUo18JEYEVRy6aBpump": {
+    "mint": "BupEH9EZeiNFfvmJF6rVGtS1pbUo18JEYEVRy6aBpump",
+    "_ts": 1795902033.9988925,
+    "abgerufen": "2026-11-28T21:40:33.998895+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
+  },
+  "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": {
+    "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
+    "_ts": 1795902040.5000105,
+    "abgerufen": "2026-11-28T21:40:40.500013+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 9.77,
+    "top10_pct": 24.15,
+    "halter": 8246,
+    "creator": "d5Ahy4FpdLnRt4kLBEtgzfj2JPMY1gXC12Z2pMeQ4y8",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 22177.508019027282,
+    "launchpad": "pump_fun",
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": false,
+      "beschreibung": true
+    }
+  },
+  "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
+    "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+    "_ts": 1795902042.172309,
+    "abgerufen": "2026-11-28T21:40:42.172311+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 15.25,
+    "top10_pct": 34.68,
+    "halter": 4155,
+    "creator": "7UY3b9xbkyFozr8bJqKLdcX7hZ7ZDuDcgczjd24Em6wp",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 48869.9477707767,
+    "launchpad": "raydium_launchlab",
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": true,
+      "beschreibung": false
+    }
+  },
+  "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": {
+    "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
+    "_ts": 1795902045.1665487,
+    "abgerufen": "2026-11-28T21:40:45.166551+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
   }
 }
