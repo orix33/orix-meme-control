@@ -49795,5 +49795,33 @@
     "abgerufen": "2026-11-28T21:40:45.166551+00:00",
     "vollstaendig": false,
     "rugcheck_zustand": "unknown"
+  },
+  "DnFB1VuBys6CWUtXyrxGuQTDzXNz1m2NsY3u4ToLwPFn": {
+    "mint": "DnFB1VuBys6CWUtXyrxGuQTDzXNz1m2NsY3u4ToLwPFn",
+    "_ts": 1795919999.0091188,
+    "abgerufen": "2026-11-29T02:39:59.009119+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
+  },
+  "2xRXNukRv3amDWtW8HQDMGMyGrD937TiWLQfmwvrNY2Y": {
+    "mint": "2xRXNukRv3amDWtW8HQDMGMyGrD937TiWLQfmwvrNY2Y",
+    "_ts": 1795919999.9076245,
+    "abgerufen": "2026-11-29T02:39:59.907628+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
+  },
+  "vg9JMBEe9cJZq3jNKJ76bqncvDdXj4tEe8NNUSCpump": {
+    "mint": "vg9JMBEe9cJZq3jNKJ76bqncvDdXj4tEe8NNUSCpump",
+    "_ts": 1795920000.8855526,
+    "abgerufen": "2026-11-29T02:40:00.885555+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
+  },
+  "4koeL4P6vuLgaSJXoFBh6qrADEMgJ6MPQmuZYMnMVwcX": {
+    "mint": "4koeL4P6vuLgaSJXoFBh6qrADEMgJ6MPQmuZYMnMVwcX",
+    "_ts": 1795920002.3815882,
+    "abgerufen": "2026-11-29T02:40:02.381590+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "unknown"
   }
 }

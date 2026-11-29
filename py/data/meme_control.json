@@ -1,8 +1,8 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 478,
-  "last_scan": "2026-11-28T21:39:58.732575+00:00",
+  "scans": 479,
+  "last_scan": "2026-11-29T02:39:00.753748+00:00",
   "offen": {
     "kontrolle": [
       {
@@ -23,10 +23,11 @@
         "liquidity_usd": 2528.5405,
         "age_minutes": 2.0,
         "status": "open",
-        "current_price_usd": 3.1631561894347996e-06,
-        "pnl_pct": 0.0,
+        "current_price_usd": 3.093819259808201e-06,
+        "pnl_pct": -2.19,
         "unknown_strikes": 0,
-        "letzte_pruefung": null
+        "letzte_pruefung": "2026-11-29T02:38:35.642751+00:00",
+        "liquidity_usd_jetzt": 2449.1951
       },
       {
         "id": "KON-1128-213958-BITCOINU",
@@ -48,135 +49,62 @@
         "status": "open",
         "current_price_usd": 0.00033731669294910727,
         "pnl_pct": 0.0,
+        "unknown_strikes": 1,
+        "letzte_pruefung": "2026-11-29T02:38:35.642751+00:00"
+      },
+      {
+        "id": "KON-1129-023900-WE",
+        "arm": "kontrolle",
+        "scan_idx": 478,
+        "opened_ts": "2026-11-29T02:39:00.753748+00:00",
+        "symbol": "WE",
+        "pool_address": "GFZkuycadHiaaAbFfRPovNSSo81ZN3s4Rwhaz6j5638y",
+        "token_address": "vg9JMBEe9cJZq3jNKJ76bqncvDdXj4tEe8NNUSCpump",
+        "entry_price_usd": 3.7676156321595616e-06,
+        "score": 5,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 3171.7627,
+        "age_minutes": 3.3,
+        "status": "open",
+        "current_price_usd": 3.7676156321595616e-06,
+        "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
       }
     ],
     "alt": [
       {
-        "id": "ALT-1128-213958-KARENBEN",
+        "id": "ALT-1129-023900-GI",
         "arm": "alt",
-        "scan_idx": 477,
-        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
-        "symbol": "KARENBENCH",
-        "pool_address": "oRCPe3yX4fTXkjQPEi9xQXXyoCyhNvuyLMbKtV4YwwV",
-        "token_address": "3ZZMrZoZuJ8jtZpYLC4jPc5HCyxhnKtKrsPHC1PeS8rm",
-        "entry_price_usd": 6.224897131494393e-05,
-        "score": 7,
+        "scan_idx": 478,
+        "opened_ts": "2026-11-29T02:39:00.753748+00:00",
+        "symbol": "GI",
+        "pool_address": "4x8W7d257a36yQPtMn6g5LTgGS2n4ySgs6AsrAiv92hb",
+        "token_address": "4koeL4P6vuLgaSJXoFBh6qrADEMgJ6MPQmuZYMnMVwcX",
+        "entry_price_usd": 1.92814040741936e-05,
+        "score": 8,
         "signals": [
           "Alter<1h",
           "Volumen-Beschleunigung",
-          "5m +76.7%",
-          "1h +76.7%",
+          "5m +15.6%",
+          "1h +15.6%",
+          "Buy-Ratio 64%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 18424.1241,
-        "age_minutes": 2.4,
+        "liquidity_usd": 33407.0657,
+        "age_minutes": 3.4,
         "status": "open",
-        "current_price_usd": 6.224897131494393e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      },
-      {
-        "id": "ALT-1128-213958-KARENBEN",
-        "arm": "alt",
-        "scan_idx": 477,
-        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
-        "symbol": "KARENBENCH",
-        "pool_address": "BSYAVyy8BDLGnxcvWA54LEaGhGkXWydMjJ4g5bpoNUd1",
-        "token_address": "9DMLdHVxDUHEfhpC3K4Y8EKBmKerKcq1GUNuLM3QARAj",
-        "entry_price_usd": 4.416777644373581e-05,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +32.8%",
-          "1h +32.8%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 14964.1141,
-        "age_minutes": 2.2,
-        "status": "open",
-        "current_price_usd": 4.416777644373581e-05,
+        "current_price_usd": 1.92814040741936e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
       }
     ],
-    "neu": [
-      {
-        "id": "NEU-1128-213958-Artcoin",
-        "arm": "neu",
-        "scan_idx": 477,
-        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
-        "symbol": "Artcoin",
-        "pool_address": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
-        "token_address": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-        "entry_price_usd": 0.00019762855771725295,
-        "score": 1,
-        "signals": [
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 34928.8979,
-        "age_minutes": 428.0,
-        "status": "open",
-        "current_price_usd": 0.00019762855771725295,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
-        "v2_score": 7,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "Top-10 nur 24 % bei reifem Token",
-          "8246 Halter"
-        ],
-        "v2_signale": {
-          "top10_pct": 24.15,
-          "halter": 8246,
-          "telegram": false,
-          "creator_haelt": false,
-          "risiko_score": 1
-        }
-      },
-      {
-        "id": "NEU-1128-213958-STEADY",
-        "arm": "neu",
-        "scan_idx": 477,
-        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
-        "symbol": "STEADY",
-        "pool_address": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
-        "token_address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-        "entry_price_usd": 0.00024047027207630003,
-        "score": 3,
-        "signals": [
-          "5m +13.1%",
-          "Buy-Ratio 67%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 67408.8165,
-        "age_minutes": 1295.5,
-        "status": "open",
-        "current_price_usd": 0.00024047027207630003,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
-        "v2_score": 7,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "Website vorhanden",
-          "Top-10 nur 35 % bei reifem Token",
-          "4155 Halter"
-        ],
-        "v2_signale": {
-          "top10_pct": 34.68,
-          "halter": 4155,
-          "telegram": false,
-          "creator_haelt": false,
-          "risiko_score": 1
-        }
-      }
-    ]
+    "neu": []
   },
   "geschlossen": {
     "kontrolle": [
@@ -27460,6 +27388,62 @@
         "liquidity_usd_jetzt": 0.0072,
         "closed_ts": "2026-11-28T04:58:19.150519+00:00",
         "close_reason": "Liquiditaet 0.01 $ (Start 15746 $) — kein Ausstieg. Schein-PnL waere +42.9% gewesen."
+      },
+      {
+        "id": "ALT-1128-213958-KARENBEN",
+        "arm": "alt",
+        "scan_idx": 477,
+        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
+        "symbol": "KARENBENCH",
+        "pool_address": "oRCPe3yX4fTXkjQPEi9xQXXyoCyhNvuyLMbKtV4YwwV",
+        "token_address": "3ZZMrZoZuJ8jtZpYLC4jPc5HCyxhnKtKrsPHC1PeS8rm",
+        "entry_price_usd": 6.224897131494393e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +76.7%",
+          "1h +76.7%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 18424.1241,
+        "age_minutes": 2.4,
+        "status": "rug",
+        "current_price_usd": 1.2484621976406978e-07,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-11-29T02:38:35.642751+00:00",
+        "liquidity_usd_jetzt": 5.884162546e-06,
+        "closed_ts": "2026-11-29T02:38:35.642751+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 18424 $) — kein Ausstieg. Schein-PnL waere -99.8% gewesen."
+      },
+      {
+        "id": "ALT-1128-213958-KARENBEN",
+        "arm": "alt",
+        "scan_idx": 477,
+        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
+        "symbol": "KARENBENCH",
+        "pool_address": "BSYAVyy8BDLGnxcvWA54LEaGhGkXWydMjJ4g5bpoNUd1",
+        "token_address": "9DMLdHVxDUHEfhpC3K4Y8EKBmKerKcq1GUNuLM3QARAj",
+        "entry_price_usd": 4.416777644373581e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +32.8%",
+          "1h +32.8%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 14964.1141,
+        "age_minutes": 2.2,
+        "status": "rug",
+        "current_price_usd": 8.462185434359251e-07,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-11-29T02:38:35.642751+00:00",
+        "liquidity_usd_jetzt": 0.007,
+        "closed_ts": "2026-11-29T02:38:35.642751+00:00",
+        "close_reason": "Liquiditaet 0.01 $ (Start 14964 $) — kein Ausstieg. Schein-PnL waere -98.1% gewesen."
       }
     ],
     "neu": [
@@ -41595,6 +41579,83 @@
         "liquidity_usd_jetzt": 4.559709593e-05,
         "closed_ts": "2026-11-28T04:58:19.150519+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 16796 $) — kein Ausstieg. Schein-PnL waere +29.7% gewesen."
+      },
+      {
+        "id": "NEU-1128-213958-Artcoin",
+        "arm": "neu",
+        "scan_idx": 477,
+        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
+        "symbol": "Artcoin",
+        "pool_address": "9WfmV3iJGQRCm7cPGqC4dqvBTEqyydqy7SFKpKakkDNv",
+        "token_address": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
+        "entry_price_usd": 0.00019762855771725295,
+        "score": 1,
+        "signals": [
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 34928.8979,
+        "age_minutes": 428.0,
+        "status": "sl",
+        "current_price_usd": 0.000162418784272899,
+        "pnl_pct": -15.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-11-29T02:38:35.642751+00:00",
+        "v2_score": 7,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Top-10 nur 24 % bei reifem Token",
+          "8246 Halter"
+        ],
+        "v2_signale": {
+          "top10_pct": 24.15,
+          "halter": 8246,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        },
+        "liquidity_usd_jetzt": 32842.0845,
+        "closed_ts": "2026-11-29T02:38:35.642751+00:00",
+        "close_reason": "Stop-Loss erreicht (roh -17.8%)"
+      },
+      {
+        "id": "NEU-1128-213958-STEADY",
+        "arm": "neu",
+        "scan_idx": 477,
+        "opened_ts": "2026-11-28T21:39:58.732575+00:00",
+        "symbol": "STEADY",
+        "pool_address": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
+        "token_address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+        "entry_price_usd": 0.00024047027207630003,
+        "score": 3,
+        "signals": [
+          "5m +13.1%",
+          "Buy-Ratio 67%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 67408.8165,
+        "age_minutes": 1295.5,
+        "status": "sl",
+        "current_price_usd": 0.00018854646419934836,
+        "pnl_pct": -15.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-11-29T02:38:35.642751+00:00",
+        "v2_score": 7,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Top-10 nur 35 % bei reifem Token",
+          "4155 Halter"
+        ],
+        "v2_signale": {
+          "top10_pct": 34.68,
+          "halter": 4155,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        },
+        "liquidity_usd_jetzt": 63338.52,
+        "closed_ts": "2026-11-29T02:38:35.642751+00:00",
+        "close_reason": "Stop-Loss erreicht (roh -21.6%)"
       }
     ]
   }
