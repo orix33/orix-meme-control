@@ -1,29 +1,32 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 488,
-  "last_scan": "2026-12-04T08:19:30.461045+00:00",
+  "scans": 489,
+  "last_scan": "2026-12-04T17:10:49.393386+00:00",
   "offen": {
     "kontrolle": [
       {
-        "id": "KON-1204-081930-OPCAT",
+        "id": "KON-1204-171049-SOLANADU",
         "arm": "kontrolle",
-        "scan_idx": 487,
-        "opened_ts": "2026-12-04T08:19:30.461045+00:00",
-        "symbol": "OPCAT",
-        "pool_address": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
-        "token_address": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
-        "entry_price_usd": 0.00012754923381634887,
-        "score": 3,
+        "scan_idx": 488,
+        "opened_ts": "2026-12-04T17:10:49.393386+00:00",
+        "symbol": "SOLANADUCK",
+        "pool_address": "HSvmfPG3zbebLQbYzxSN8xakfRfDBy1P1SkUkk9jyvpE",
+        "token_address": "6Bz859pZ3vtW3BrzKn6WSRTWfK8UNMY1yD8vC4kGmBPp",
+        "entry_price_usd": 1.4260505075472721e-05,
+        "score": 8,
         "signals": [
-          "1h +67.8%",
-          "Buy-Ratio 71%",
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +201.4%",
+          "1h +201.4%",
+          "Buy-Ratio 61%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 31940.1328,
-        "age_minutes": 660.0,
+        "liquidity_usd": 4272.4334,
+        "age_minutes": 2.6,
         "status": "open",
-        "current_price_usd": 0.00012754923381634887,
+        "current_price_usd": 1.4260505075472721e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
@@ -31,73 +34,32 @@
     ],
     "alt": [
       {
-        "id": "ALT-1204-081930-Jesus",
+        "id": "ALT-1204-171049-MICRODUC",
         "arm": "alt",
-        "scan_idx": 487,
-        "opened_ts": "2026-12-04T08:19:30.461045+00:00",
-        "symbol": "Jesus",
-        "pool_address": "37PdChzxR1hJvE4ZhdaGERma6urJCBc6nt9xwQMXP5B3",
-        "token_address": "DfeN5vFzXsSam7EqKr8X87Ddi6eVSMo3aWjGuRpqJj15",
-        "entry_price_usd": 0.00011899924312821074,
-        "score": 8,
+        "scan_idx": 488,
+        "opened_ts": "2026-12-04T17:10:49.393386+00:00",
+        "symbol": "MICRODUCK",
+        "pool_address": "EvDAy3FztqpjHZjKELV1UGLmkdNnFoCTArSWcxLL9ZEy",
+        "token_address": "8qkDvPGmkkGHv1JaEyzLrJsauW6xGda88mpcSKL1pHaR",
+        "entry_price_usd": 4.0930570934696414e-05,
+        "score": 7,
         "signals": [
           "Alter<1h",
           "Volumen-Beschleunigung",
-          "5m +52.7%",
-          "1h +52.7%",
-          "Buy-Ratio 78%",
+          "5m +13.1%",
+          "1h +13.1%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 12837.4917,
-        "age_minutes": 3.7,
+        "liquidity_usd": 13830.6669,
+        "age_minutes": 1.9,
         "status": "open",
-        "current_price_usd": 0.00011899924312821074,
+        "current_price_usd": 4.0930570934696414e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
       }
     ],
-    "neu": [
-      {
-        "id": "NEU-1204-081930-HEDGE",
-        "arm": "neu",
-        "scan_idx": 487,
-        "opened_ts": "2026-12-04T08:19:30.461045+00:00",
-        "symbol": "HEDGE",
-        "pool_address": "4UeEHW9GqhaBotmr7omgrpf46qs8Q7jeZ5E3936ztNjM",
-        "token_address": "57aK2GCZ5NnFUfKEn7D9XCAUS5p3nRKy2ThUafikwMT8",
-        "entry_price_usd": 9.00566137421576e-06,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +27.6%",
-          "1h +27.6%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 15475.6706,
-        "age_minutes": 3.2,
-        "status": "open",
-        "current_price_usd": 9.00566137421576e-06,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
-        "v2_score": 4,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "Website vorhanden",
-          "151 Halter — viel fuer einen jungen Pool",
-          "RugCheck-Risiko 52 (hoch)"
-        ],
-        "v2_signale": {
-          "top10_pct": 95.15,
-          "halter": 151,
-          "telegram": false,
-          "creator_haelt": false,
-          "risiko_score": 52
-        }
-      }
-    ]
+    "neu": []
   },
   "geschlossen": {
     "kontrolle": [
@@ -13582,6 +13544,32 @@
         "liquidity_usd_jetzt": 13862.2473,
         "closed_ts": "2026-12-04T08:19:25.013426+00:00",
         "close_reason": "Stop-Loss erreicht (roh -86.4%)"
+      },
+      {
+        "id": "KON-1204-081930-OPCAT",
+        "arm": "kontrolle",
+        "scan_idx": 487,
+        "opened_ts": "2026-12-04T08:19:30.461045+00:00",
+        "symbol": "OPCAT",
+        "pool_address": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+        "token_address": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
+        "entry_price_usd": 0.00012754923381634887,
+        "score": 3,
+        "signals": [
+          "1h +67.8%",
+          "Buy-Ratio 71%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 31940.1328,
+        "age_minutes": 660.0,
+        "status": "expired",
+        "current_price_usd": 0.00011238087865999253,
+        "pnl_pct": -11.89,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-04T17:10:43.559979+00:00",
+        "liquidity_usd_jetzt": 30386.6427,
+        "closed_ts": "2026-12-04T17:10:43.559979+00:00",
+        "close_reason": "Horizont erreicht (531 min)"
       }
     ],
     "alt": [
@@ -27706,6 +27694,35 @@
         "liquidity_usd_jetzt": 1516.6552,
         "closed_ts": "2026-12-04T08:19:25.013426+00:00",
         "close_reason": "Stop-Loss erreicht (roh -83.0%)"
+      },
+      {
+        "id": "ALT-1204-081930-Jesus",
+        "arm": "alt",
+        "scan_idx": 487,
+        "opened_ts": "2026-12-04T08:19:30.461045+00:00",
+        "symbol": "Jesus",
+        "pool_address": "37PdChzxR1hJvE4ZhdaGERma6urJCBc6nt9xwQMXP5B3",
+        "token_address": "DfeN5vFzXsSam7EqKr8X87Ddi6eVSMo3aWjGuRpqJj15",
+        "entry_price_usd": 0.00011899924312821074,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +52.7%",
+          "1h +52.7%",
+          "Buy-Ratio 78%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 12837.4917,
+        "age_minutes": 3.7,
+        "status": "rug",
+        "current_price_usd": 0.00022927462763158113,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-04T17:10:43.559979+00:00",
+        "liquidity_usd_jetzt": 4.033264595e-06,
+        "closed_ts": "2026-12-04T17:10:43.559979+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 12837 $) — kein Ausstieg. Schein-PnL waere +92.7% gewesen."
       }
     ],
     "neu": [
@@ -41999,6 +42016,48 @@
         "liquidity_usd_jetzt": 1485.3384,
         "closed_ts": "2026-12-04T08:19:25.013426+00:00",
         "close_reason": "Stop-Loss erreicht (roh -67.6%)"
+      },
+      {
+        "id": "NEU-1204-081930-HEDGE",
+        "arm": "neu",
+        "scan_idx": 487,
+        "opened_ts": "2026-12-04T08:19:30.461045+00:00",
+        "symbol": "HEDGE",
+        "pool_address": "4UeEHW9GqhaBotmr7omgrpf46qs8Q7jeZ5E3936ztNjM",
+        "token_address": "57aK2GCZ5NnFUfKEn7D9XCAUS5p3nRKy2ThUafikwMT8",
+        "entry_price_usd": 9.00566137421576e-06,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +27.6%",
+          "1h +27.6%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 15475.6706,
+        "age_minutes": 3.2,
+        "status": "rug",
+        "current_price_usd": 4.298479421773399e-08,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-04T17:10:43.559979+00:00",
+        "v2_score": 4,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "151 Halter — viel fuer einen jungen Pool",
+          "RugCheck-Risiko 52 (hoch)"
+        ],
+        "v2_signale": {
+          "top10_pct": 95.15,
+          "halter": 151,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 52
+        },
+        "liquidity_usd_jetzt": 0.0064,
+        "closed_ts": "2026-12-04T17:10:43.559979+00:00",
+        "close_reason": "Liquiditaet 0.01 $ (Start 15476 $) — kein Ausstieg. Schein-PnL waere -99.5% gewesen."
       }
     ]
   }
