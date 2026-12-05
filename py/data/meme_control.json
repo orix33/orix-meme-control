@@ -1,12 +1,104 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 491,
-  "last_scan": "2026-12-05T07:27:47.513741+00:00",
+  "scans": 492,
+  "last_scan": "2026-12-05T16:36:14.299824+00:00",
   "offen": {
-    "kontrolle": [],
-    "alt": [],
-    "neu": []
+    "kontrolle": [
+      {
+        "id": "KON-1205-163614-DOE",
+        "arm": "kontrolle",
+        "scan_idx": 491,
+        "opened_ts": "2026-12-05T16:36:14.299824+00:00",
+        "symbol": "DOE",
+        "pool_address": "4TfgPHNsYTo6BtmFWKFFcnLVCUD8XsPwvG3HgYwQrRne",
+        "token_address": "zxfF4d5ca9jzagoW75ZaXC1FSNWnYcRTr28374ND1GE",
+        "entry_price_usd": 1.0693333984251534e-05,
+        "score": 6,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "Buy-Ratio 62%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 20795.0291,
+        "age_minutes": 4.3,
+        "status": "open",
+        "current_price_usd": 1.0693333984251534e-05,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "alt": [
+      {
+        "id": "ALT-1205-163614-Reindeer",
+        "arm": "alt",
+        "scan_idx": 491,
+        "opened_ts": "2026-12-05T16:36:14.299824+00:00",
+        "symbol": "Reindeer",
+        "pool_address": "448JDf4EsHb6XokH7nFY9dbZV8CkaYXLbjN9724jarFs",
+        "token_address": "H3VzHPYSfsVDWuy5pPUUuY7DczbcuJ1ph6PMDFef9S8R",
+        "entry_price_usd": 1.2257318112496554e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +11.6%",
+          "1h +11.6%",
+          "Buy-Ratio 67%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 23019.5173,
+        "age_minutes": 3.9,
+        "status": "open",
+        "current_price_usd": 1.2257318112496554e-05,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "neu": [
+      {
+        "id": "NEU-1205-163614-McJOB",
+        "arm": "neu",
+        "scan_idx": 491,
+        "opened_ts": "2026-12-05T16:36:14.299824+00:00",
+        "symbol": "McJOB",
+        "pool_address": "BA7XPEmU3euYgnWjjn5TSbkcN2sbbsrcwptnVGn2Ug2k",
+        "token_address": "HxJZ3JKfYEqJQK1yhTFTrDw1vFzggW1Er5AQn5fLpump",
+        "entry_price_usd": 7.108005564530341e-06,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +57.9%",
+          "1h +57.9%",
+          "Buy-Ratio 64%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 3427.097,
+        "age_minutes": 5.4,
+        "status": "open",
+        "current_price_usd": 7.108005564530341e-06,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null,
+        "v2_score": 6,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "249 Halter — viel fuer einen jungen Pool"
+        ],
+        "v2_signale": {
+          "top10_pct": 61.2,
+          "halter": 249,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        }
+      }
+    ]
   },
   "geschlossen": {
     "kontrolle": [
