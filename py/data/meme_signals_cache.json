@@ -50582,5 +50582,84 @@
     "socials": {
       "erreichbar": false
     }
+  },
+  "5VqGVmRn4AEHEMk7pnSTQnejVN5EmoemKrGxoa6hwn3V": {
+    "mint": "5VqGVmRn4AEHEMk7pnSTQnejVN5EmoemKrGxoa6hwn3V",
+    "_ts": 1796592264.3717148,
+    "abgerufen": "2026-12-06T21:24:24.371716+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 61,
+    "rugged_flag": false,
+    "top1_pct": 84.16,
+    "top10_pct": 97.52,
+    "halter": 121,
+    "creator": null,
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 1.976738774904751e-07,
+    "launchpad": null,
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": true,
+      "beschreibung": false
+    }
+  },
+  "EpCkjdbimjbtMcCeencmsRwq6oxkM58fVeGgJDfr6AVZ": {
+    "mint": "EpCkjdbimjbtMcCeencmsRwq6oxkM58fVeGgJDfr6AVZ",
+    "_ts": 1796592266.342172,
+    "abgerufen": "2026-12-06T21:24:26.342175+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 52,
+    "rugged_flag": false,
+    "top1_pct": 80.05,
+    "top10_pct": 95.25,
+    "halter": 620,
+    "creator": null,
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 13418.602215605726,
+    "launchpad": "meteora_dbc",
+    "socials": {
+      "erreichbar": false
+    }
+  },
+  "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
+    "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+    "_ts": 1796592268.934784,
+    "abgerufen": "2026-12-06T21:24:28.934787+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 7.42,
+    "top10_pct": 21.2,
+    "halter": 9723,
+    "creator": "431SsmebtbeM7ProVpNxBZotY2rvkppCin2sNZ13vEkM",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 2,
+    "graph_insider": 30,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 101767.29309726422,
+    "launchpad": "pump_fun",
+    "socials": {
+      "erreichbar": false
+    }
   }
 }
