@@ -1,100 +1,12 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 502,
-  "last_scan": "2026-12-09T11:44:37.925924+00:00",
+  "scans": 503,
+  "last_scan": "2026-12-10T01:45:24.468873+00:00",
   "offen": {
-    "kontrolle": [
-      {
-        "id": "KON-1209-114437-BITCAT",
-        "arm": "kontrolle",
-        "scan_idx": 501,
-        "opened_ts": "2026-12-09T11:44:37.925924+00:00",
-        "symbol": "BITCAT",
-        "pool_address": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
-        "token_address": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump",
-        "entry_price_usd": 0.0002976098400882938,
-        "score": 4,
-        "signals": [
-          "Volumen-Beschleunigung",
-          "1h +34.9%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 37889.2571,
-        "age_minutes": 793.3,
-        "status": "open",
-        "current_price_usd": 0.0002976098400882938,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
-    "alt": [
-      {
-        "id": "ALT-1209-114437-JOSE",
-        "arm": "alt",
-        "scan_idx": 501,
-        "opened_ts": "2026-12-09T11:44:37.925924+00:00",
-        "symbol": "JOSE",
-        "pool_address": "G7T5BafAKKpuL77mpwChqpYqJZtUgPbqMPGHHMX23TuF",
-        "token_address": "14dW2AmrWdgfNxiHeR15PNnf8mivRv4V4hpyZKFxYVAQ",
-        "entry_price_usd": 4.164607147756554e-07,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +3.3%",
-          "Buy-Ratio 60%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 75124.6449,
-        "age_minutes": 1.8,
-        "status": "open",
-        "current_price_usd": 4.164607147756554e-07,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
-    "neu": [
-      {
-        "id": "NEU-1209-114437-MATHCOIN",
-        "arm": "neu",
-        "scan_idx": 501,
-        "opened_ts": "2026-12-09T11:44:37.925924+00:00",
-        "symbol": "MATHCOIN",
-        "pool_address": "GC7ARYZwJneLYm6YMfytiNkKJWCgvf3YtKm6eQmWx6AT",
-        "token_address": "4xnjsf1UfhrXke77FHNLeNQ7fCzLRehGroqptLe55SXD",
-        "entry_price_usd": 5.096285700323129e-06,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +101.4%",
-          "1h +101.4%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 2516.6858,
-        "age_minutes": 1.8,
-        "status": "open",
-        "current_price_usd": 5.096285700323129e-06,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
-        "v2_score": 5,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "160 Halter — viel fuer einen jungen Pool"
-        ],
-        "v2_signale": {
-          "top10_pct": 79.04,
-          "halter": 160,
-          "telegram": false,
-          "creator_haelt": false,
-          "risiko_score": 1
-        }
-      }
-    ]
+    "kontrolle": [],
+    "alt": [],
+    "neu": []
   },
   "geschlossen": {
     "kontrolle": [
@@ -13822,6 +13734,32 @@
         "liquidity_usd_jetzt": 8.855050493e-05,
         "closed_ts": "2026-12-09T00:20:13.396771+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 14421 $) — kein Ausstieg. Schein-PnL waere +76.1% gewesen."
+      },
+      {
+        "id": "KON-1209-114437-BITCAT",
+        "arm": "kontrolle",
+        "scan_idx": 501,
+        "opened_ts": "2026-12-09T11:44:37.925924+00:00",
+        "symbol": "BITCAT",
+        "pool_address": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
+        "token_address": "EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump",
+        "entry_price_usd": 0.0002976098400882938,
+        "score": 4,
+        "signals": [
+          "Volumen-Beschleunigung",
+          "1h +34.9%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 37889.2571,
+        "age_minutes": 793.3,
+        "status": "sl",
+        "current_price_usd": 2.0901467540984253e-06,
+        "pnl_pct": -15.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-10T01:45:18.870615+00:00",
+        "liquidity_usd_jetzt": 2222.3525,
+        "closed_ts": "2026-12-10T01:45:18.870615+00:00",
+        "close_reason": "Stop-Loss erreicht (roh -99.3%)"
       }
     ],
     "alt": [
@@ -28204,6 +28142,34 @@
         "liquidity_usd_jetzt": 0.0001147405818,
         "closed_ts": "2026-12-08T13:28:27.567636+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 24887 $) — kein Ausstieg. Schein-PnL waere +44.4% gewesen."
+      },
+      {
+        "id": "ALT-1209-114437-JOSE",
+        "arm": "alt",
+        "scan_idx": 501,
+        "opened_ts": "2026-12-09T11:44:37.925924+00:00",
+        "symbol": "JOSE",
+        "pool_address": "G7T5BafAKKpuL77mpwChqpYqJZtUgPbqMPGHHMX23TuF",
+        "token_address": "14dW2AmrWdgfNxiHeR15PNnf8mivRv4V4hpyZKFxYVAQ",
+        "entry_price_usd": 4.164607147756554e-07,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +3.3%",
+          "Buy-Ratio 60%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 75124.6449,
+        "age_minutes": 1.8,
+        "status": "rug",
+        "current_price_usd": 0.030978059463768384,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-10T01:45:18.870615+00:00",
+        "liquidity_usd_jetzt": 0.0488,
+        "closed_ts": "2026-12-10T01:45:18.870615+00:00",
+        "close_reason": "Liquiditaet 0.05 $ (Start 75125 $) — kein Ausstieg. Schein-PnL waere +7438311.0% gewesen."
       }
     ],
     "neu": [
@@ -42743,6 +42709,46 @@
         "liquidity_usd_jetzt": 2524.2745,
         "closed_ts": "2026-12-08T13:28:27.567636+00:00",
         "close_reason": "Stop-Loss erreicht (roh -23.1%)"
+      },
+      {
+        "id": "NEU-1209-114437-MATHCOIN",
+        "arm": "neu",
+        "scan_idx": 501,
+        "opened_ts": "2026-12-09T11:44:37.925924+00:00",
+        "symbol": "MATHCOIN",
+        "pool_address": "GC7ARYZwJneLYm6YMfytiNkKJWCgvf3YtKm6eQmWx6AT",
+        "token_address": "4xnjsf1UfhrXke77FHNLeNQ7fCzLRehGroqptLe55SXD",
+        "entry_price_usd": 5.096285700323129e-06,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +101.4%",
+          "1h +101.4%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 2516.6858,
+        "age_minutes": 1.8,
+        "status": "sl",
+        "current_price_usd": 1.8070511650878454e-06,
+        "pnl_pct": -15.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-10T01:45:18.870615+00:00",
+        "v2_score": 5,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "160 Halter — viel fuer einen jungen Pool"
+        ],
+        "v2_signale": {
+          "top10_pct": 79.04,
+          "halter": 160,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        },
+        "liquidity_usd_jetzt": 1400.8028,
+        "closed_ts": "2026-12-10T01:45:18.870615+00:00",
+        "close_reason": "Stop-Loss erreicht (roh -64.5%)"
       }
     ]
   }
