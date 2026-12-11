@@ -1,12 +1,100 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 504,
-  "last_scan": "2026-12-10T15:59:36.696230+00:00",
+  "scans": 505,
+  "last_scan": "2026-12-11T07:59:47.397585+00:00",
   "offen": {
-    "kontrolle": [],
-    "alt": [],
-    "neu": []
+    "kontrolle": [
+      {
+        "id": "KON-1211-075947-BITPE",
+        "arm": "kontrolle",
+        "scan_idx": 504,
+        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
+        "symbol": "BITPE",
+        "pool_address": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+        "token_address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+        "entry_price_usd": 0.0014150545510933947,
+        "score": 2,
+        "signals": [
+          "5m +5.4%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 80298.7976,
+        "age_minutes": 849.7,
+        "status": "open",
+        "current_price_usd": 0.0014150545510933947,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "alt": [
+      {
+        "id": "ALT-1211-075947-DoomerBe",
+        "arm": "alt",
+        "scan_idx": 504,
+        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
+        "symbol": "DoomerBench",
+        "pool_address": "2yP9oe7yzQ7qgFbdpEddXWTT9KjuhXGqCAQBTrL41QMm",
+        "token_address": "8w9Y5wX77nAeU42o84rw7HRY9Jtpwjba4Qjb3YN9pump",
+        "entry_price_usd": 4.190832104751177e-06,
+        "score": 6,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "1h +22.1%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 3227.745,
+        "age_minutes": 5.1,
+        "status": "open",
+        "current_price_usd": 4.190832104751177e-06,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "neu": [
+      {
+        "id": "NEU-1211-075947-bob",
+        "arm": "neu",
+        "scan_idx": 504,
+        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
+        "symbol": "bob",
+        "pool_address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+        "token_address": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+        "entry_price_usd": 0.00019619798432665667,
+        "score": 5,
+        "signals": [
+          "Volumen-Beschleunigung",
+          "5m +14.1%",
+          "1h +20.2%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 31558.6045,
+        "age_minutes": 931.7,
+        "status": "open",
+        "current_price_usd": 0.00019619798432665667,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null,
+        "v2_score": 6,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Top-10 nur 29 % bei reifem Token",
+          "7245 Halter",
+          "10 Insider-Netzwerke"
+        ],
+        "v2_signale": {
+          "top10_pct": 28.68,
+          "halter": 7245,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        }
+      }
+    ]
   },
   "geschlossen": {
     "kontrolle": [
