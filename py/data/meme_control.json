@@ -1,28 +1,32 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 505,
-  "last_scan": "2026-12-11T07:59:47.397585+00:00",
+  "scans": 506,
+  "last_scan": "2026-12-12T01:23:52.267319+00:00",
   "offen": {
     "kontrolle": [
       {
-        "id": "KON-1211-075947-BITPE",
+        "id": "KON-1212-012352-Glyph",
         "arm": "kontrolle",
-        "scan_idx": 504,
-        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
-        "symbol": "BITPE",
-        "pool_address": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
-        "token_address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
-        "entry_price_usd": 0.0014150545510933947,
-        "score": 2,
+        "scan_idx": 505,
+        "opened_ts": "2026-12-12T01:23:52.267319+00:00",
+        "symbol": "Glyph",
+        "pool_address": "4MCvvvAjs2URNPBKD2v5px894yXQLFhDYKxuaq6DCtBs",
+        "token_address": "EZsenvCKmHKFf8dt2VZ6zUNNtjPio4QP65T6An3tpump",
+        "entry_price_usd": 5.197017469549706e-05,
+        "score": 8,
         "signals": [
-          "5m +5.4%",
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +112.6%",
+          "1h +112.6%",
+          "Buy-Ratio 69%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 80298.7976,
-        "age_minutes": 849.7,
+        "liquidity_usd": 10547.1337,
+        "age_minutes": 2.6,
         "status": "open",
-        "current_price_usd": 0.0014150545510933947,
+        "current_price_usd": 5.197017469549706e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
@@ -30,25 +34,27 @@
     ],
     "alt": [
       {
-        "id": "ALT-1211-075947-DoomerBe",
+        "id": "ALT-1212-012352-SALAM",
         "arm": "alt",
-        "scan_idx": 504,
-        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
-        "symbol": "DoomerBench",
-        "pool_address": "2yP9oe7yzQ7qgFbdpEddXWTT9KjuhXGqCAQBTrL41QMm",
-        "token_address": "8w9Y5wX77nAeU42o84rw7HRY9Jtpwjba4Qjb3YN9pump",
-        "entry_price_usd": 4.190832104751177e-06,
-        "score": 6,
+        "scan_idx": 505,
+        "opened_ts": "2026-12-12T01:23:52.267319+00:00",
+        "symbol": "SALAM",
+        "pool_address": "12SzmMXKtK9HhGdNXu7jbRaN2DmFUsK1Dzp6Za2UPoJE",
+        "token_address": "3F6GbfYo8UR6njQpmXsK6N5uiu4iqgCbHjbtdGcgXCrh",
+        "entry_price_usd": 1.7936027975851445e-05,
+        "score": 8,
         "signals": [
           "Alter<1h",
           "Volumen-Beschleunigung",
-          "1h +22.1%",
+          "5m +43.4%",
+          "1h +43.4%",
+          "Buy-Ratio 62%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 3227.745,
-        "age_minutes": 5.1,
+        "liquidity_usd": 11674.9105,
+        "age_minutes": 2.9,
         "status": "open",
-        "current_price_usd": 4.190832104751177e-06,
+        "current_price_usd": 1.7936027975851445e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
@@ -56,25 +62,27 @@
     ],
     "neu": [
       {
-        "id": "NEU-1211-075947-bob",
+        "id": "NEU-1212-012352-BI",
         "arm": "neu",
-        "scan_idx": 504,
-        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
-        "symbol": "bob",
-        "pool_address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
-        "token_address": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
-        "entry_price_usd": 0.00019619798432665667,
-        "score": 5,
+        "scan_idx": 505,
+        "opened_ts": "2026-12-12T01:23:52.267319+00:00",
+        "symbol": "BI",
+        "pool_address": "A46pbnsEhw7qxXiyhtupBBmkpQGQLJDaMsH7oyh5e8UE",
+        "token_address": "B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA",
+        "entry_price_usd": 8.748872492753769e-06,
+        "score": 8,
         "signals": [
+          "Alter<1h",
           "Volumen-Beschleunigung",
-          "5m +14.1%",
-          "1h +20.2%",
+          "5m +416.6%",
+          "1h +416.6%",
+          "Buy-Ratio 69%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 31558.6045,
-        "age_minutes": 931.7,
+        "liquidity_usd": 3952.7288,
+        "age_minutes": 2.1,
         "status": "open",
-        "current_price_usd": 0.00019619798432665667,
+        "current_price_usd": 8.748872492753769e-06,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null,
@@ -82,13 +90,11 @@
         "v2_warum": [
           "Twitter vorhanden",
           "Website vorhanden",
-          "Top-10 nur 29 % bei reifem Token",
-          "7245 Halter",
-          "10 Insider-Netzwerke"
+          "335 Halter — viel fuer einen jungen Pool"
         ],
         "v2_signale": {
-          "top10_pct": 28.68,
-          "halter": 7245,
+          "top10_pct": 51.52,
+          "halter": 335,
           "telegram": false,
           "creator_haelt": false,
           "risiko_score": 1
@@ -13848,6 +13854,31 @@
         "liquidity_usd_jetzt": 2222.3525,
         "closed_ts": "2026-12-10T01:45:18.870615+00:00",
         "close_reason": "Stop-Loss erreicht (roh -99.3%)"
+      },
+      {
+        "id": "KON-1211-075947-BITPE",
+        "arm": "kontrolle",
+        "scan_idx": 504,
+        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
+        "symbol": "BITPE",
+        "pool_address": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+        "token_address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+        "entry_price_usd": 0.0014150545510933947,
+        "score": 2,
+        "signals": [
+          "5m +5.4%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 80298.7976,
+        "age_minutes": 849.7,
+        "status": "rug",
+        "current_price_usd": 1.4517918010763933e-06,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-12T01:23:46.861240+00:00",
+        "liquidity_usd_jetzt": 1690.2368,
+        "closed_ts": "2026-12-12T01:23:46.861240+00:00",
+        "close_reason": "Liquiditaet 1690.24 $ (Start 80299 $) — kein Ausstieg. Schein-PnL waere -99.9% gewesen."
       }
     ],
     "alt": [
@@ -28258,6 +28289,33 @@
         "liquidity_usd_jetzt": 0.0488,
         "closed_ts": "2026-12-10T01:45:18.870615+00:00",
         "close_reason": "Liquiditaet 0.05 $ (Start 75125 $) — kein Ausstieg. Schein-PnL waere +7438311.0% gewesen."
+      },
+      {
+        "id": "ALT-1211-075947-DoomerBe",
+        "arm": "alt",
+        "scan_idx": 504,
+        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
+        "symbol": "DoomerBench",
+        "pool_address": "2yP9oe7yzQ7qgFbdpEddXWTT9KjuhXGqCAQBTrL41QMm",
+        "token_address": "8w9Y5wX77nAeU42o84rw7HRY9Jtpwjba4Qjb3YN9pump",
+        "entry_price_usd": 4.190832104751177e-06,
+        "score": 6,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "1h +22.1%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 3227.745,
+        "age_minutes": 5.1,
+        "status": "expired",
+        "current_price_usd": 3.58986786981545e-06,
+        "pnl_pct": -14.34,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-12T01:23:46.861240+00:00",
+        "liquidity_usd_jetzt": 2845.216,
+        "closed_ts": "2026-12-12T01:23:46.861240+00:00",
+        "close_reason": "Horizont erreicht (1044 min)"
       }
     ],
     "neu": [
@@ -42837,6 +42895,48 @@
         "liquidity_usd_jetzt": 1400.8028,
         "closed_ts": "2026-12-10T01:45:18.870615+00:00",
         "close_reason": "Stop-Loss erreicht (roh -64.5%)"
+      },
+      {
+        "id": "NEU-1211-075947-bob",
+        "arm": "neu",
+        "scan_idx": 504,
+        "opened_ts": "2026-12-11T07:59:47.397585+00:00",
+        "symbol": "bob",
+        "pool_address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+        "token_address": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+        "entry_price_usd": 0.00019619798432665667,
+        "score": 5,
+        "signals": [
+          "Volumen-Beschleunigung",
+          "5m +14.1%",
+          "1h +20.2%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 31558.6045,
+        "age_minutes": 931.7,
+        "status": "sl",
+        "current_price_usd": 3.835746331901702e-05,
+        "pnl_pct": -15.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-12T01:23:46.861240+00:00",
+        "v2_score": 6,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Top-10 nur 29 % bei reifem Token",
+          "7245 Halter",
+          "10 Insider-Netzwerke"
+        ],
+        "v2_signale": {
+          "top10_pct": 28.68,
+          "halter": 7245,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        },
+        "liquidity_usd_jetzt": 13916.3643,
+        "closed_ts": "2026-12-12T01:23:46.861240+00:00",
+        "close_reason": "Stop-Loss erreicht (roh -80.4%)"
       }
     ]
   }
