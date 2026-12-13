@@ -51425,5 +51425,88 @@
       "website": false,
       "beschreibung": true
     }
+  },
+  "BQR5qGjpQCrKaj1jmmmd9eFnMeifk2t55tRPK6R3EMMD": {
+    "mint": "BQR5qGjpQCrKaj1jmmmd9eFnMeifk2t55tRPK6R3EMMD",
+    "_ts": 1797142021.9580488,
+    "abgerufen": "2026-12-13T06:07:01.958050+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 52,
+    "rugged_flag": false,
+    "top1_pct": 80.05,
+    "top10_pct": 94.87,
+    "halter": 599,
+    "creator": null,
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 13870.707971140886,
+    "launchpad": "meteora_dbc",
+    "socials": {
+      "erreichbar": false
+    }
+  },
+  "GtMx2s5mMKeys9chTDKRsQ3asyykLh1U8pxJKAkYpump": {
+    "mint": "GtMx2s5mMKeys9chTDKRsQ3asyykLh1U8pxJKAkYpump",
+    "_ts": 1797142023.653327,
+    "abgerufen": "2026-12-13T06:07:03.653330+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 90.95,
+    "top10_pct": 100.0,
+    "halter": 65,
+    "creator": "8iHmgg6k75yDpr73hKXDX3Vbc74HYeZVCXefKqMuhP7V",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 2974.0019734370735,
+    "launchpad": "pump_fun",
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": false,
+      "beschreibung": true
+    }
+  },
+  "8ccMSFrVgvNupfAKBrjY5nndLhgngcoHjtxP9Dk1Tw2A": {
+    "mint": "8ccMSFrVgvNupfAKBrjY5nndLhgngcoHjtxP9Dk1Tw2A",
+    "_ts": 1797142026.5929327,
+    "abgerufen": "2026-12-13T06:07:06.592935+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 52,
+    "rugged_flag": false,
+    "top1_pct": 80.09,
+    "top10_pct": 95.31,
+    "halter": 301,
+    "creator": "9MFc8N94TZvBLTMugQFmGbRJYBvunUEDeWLArPMgeBW5",
+    "creator_haelt": true,
+    "creator_balance_roh": 46622994221,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 17896.589728426035,
+    "launchpad": "meteora_dbc",
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": true,
+      "beschreibung": false
+    }
   }
 }
