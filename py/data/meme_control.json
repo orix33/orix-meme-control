@@ -1,104 +1,12 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 508,
-  "last_scan": "2026-12-13T06:06:15.669482+00:00",
+  "scans": 509,
+  "last_scan": "2026-12-13T21:21:10.966093+00:00",
   "offen": {
-    "kontrolle": [
-      {
-        "id": "KON-1213-060615-asdlkjfa",
-        "arm": "kontrolle",
-        "scan_idx": 507,
-        "opened_ts": "2026-12-13T06:06:15.669482+00:00",
-        "symbol": "asdlkjfaskjhd",
-        "pool_address": "3ZKuWrcvVsc5cVaHcEbZyNEy7bdCP4SxyArzu3ehz9F7",
-        "token_address": "GtMx2s5mMKeys9chTDKRsQ3asyykLh1U8pxJKAkYpump",
-        "entry_price_usd": 3.6797251931691676e-06,
-        "score": 5,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 2939.4469,
-        "age_minutes": 3.2,
-        "status": "open",
-        "current_price_usd": 3.6797251931691676e-06,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
-    "alt": [
-      {
-        "id": "ALT-1213-060615-菜猫猫",
-        "arm": "alt",
-        "scan_idx": 507,
-        "opened_ts": "2026-12-13T06:06:15.669482+00:00",
-        "symbol": "菜猫猫",
-        "pool_address": "AVGRRESk6ENVqtpqLUtZiPiDPPL8R5H3qF4SbNyRKpKE",
-        "token_address": "BQR5qGjpQCrKaj1jmmmd9eFnMeifk2t55tRPK6R3EMMD",
-        "entry_price_usd": 6.307751488040125e-05,
-        "score": 8,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +127.6%",
-          "1h +127.6%",
-          "Buy-Ratio 70%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 12742.3093,
-        "age_minutes": 3.0,
-        "status": "open",
-        "current_price_usd": 6.307751488040125e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
-    "neu": [
-      {
-        "id": "NEU-1213-060615-菜猫猫",
-        "arm": "neu",
-        "scan_idx": 507,
-        "opened_ts": "2026-12-13T06:06:15.669482+00:00",
-        "symbol": "菜猫猫",
-        "pool_address": "AfTsCMDMMCwiEN6rGzmmaR7bmAHxoiCjyVywk26Rn7ar",
-        "token_address": "8ccMSFrVgvNupfAKBrjY5nndLhgngcoHjtxP9Dk1Tw2A",
-        "entry_price_usd": 7.561932452535584e-05,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +133.5%",
-          "1h +133.5%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 16421.8101,
-        "age_minutes": 3.2,
-        "status": "open",
-        "current_price_usd": 7.561932452535584e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
-        "v2_score": 7,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "Website vorhanden",
-          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
-          "301 Halter — viel fuer einen jungen Pool",
-          "RugCheck-Risiko 52 (hoch)"
-        ],
-        "v2_signale": {
-          "top10_pct": 95.31,
-          "halter": 301,
-          "telegram": false,
-          "creator_haelt": true,
-          "risiko_score": 52
-        }
-      }
-    ]
+    "kontrolle": [],
+    "alt": [],
+    "neu": []
   },
   "geschlossen": {
     "kontrolle": [
@@ -13932,6 +13840,32 @@
         "liquidity_usd_jetzt": 110247.7676,
         "closed_ts": "2026-12-13T06:06:10.147441+00:00",
         "close_reason": "Take-Profit erreicht (roh +68.2%)"
+      },
+      {
+        "id": "KON-1213-060615-asdlkjfa",
+        "arm": "kontrolle",
+        "scan_idx": 507,
+        "opened_ts": "2026-12-13T06:06:15.669482+00:00",
+        "symbol": "asdlkjfaskjhd",
+        "pool_address": "3ZKuWrcvVsc5cVaHcEbZyNEy7bdCP4SxyArzu3ehz9F7",
+        "token_address": "GtMx2s5mMKeys9chTDKRsQ3asyykLh1U8pxJKAkYpump",
+        "entry_price_usd": 3.6797251931691676e-06,
+        "score": 5,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 2939.4469,
+        "age_minutes": 3.2,
+        "status": "expired",
+        "current_price_usd": 3.4729798584759127e-06,
+        "pnl_pct": -5.62,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-13T21:21:05.288889+00:00",
+        "liquidity_usd_jetzt": 2514.8461,
+        "closed_ts": "2026-12-13T21:21:05.288889+00:00",
+        "close_reason": "Horizont erreicht (915 min)"
       }
     ],
     "alt": [
@@ -28426,6 +28360,35 @@
         "liquidity_usd_jetzt": 13558.369,
         "closed_ts": "2026-12-13T06:06:10.147441+00:00",
         "close_reason": "Stop-Loss erreicht (roh -78.5%)"
+      },
+      {
+        "id": "ALT-1213-060615-菜猫猫",
+        "arm": "alt",
+        "scan_idx": 507,
+        "opened_ts": "2026-12-13T06:06:15.669482+00:00",
+        "symbol": "菜猫猫",
+        "pool_address": "AVGRRESk6ENVqtpqLUtZiPiDPPL8R5H3qF4SbNyRKpKE",
+        "token_address": "BQR5qGjpQCrKaj1jmmmd9eFnMeifk2t55tRPK6R3EMMD",
+        "entry_price_usd": 6.307751488040125e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +127.6%",
+          "1h +127.6%",
+          "Buy-Ratio 70%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 12742.3093,
+        "age_minutes": 3.0,
+        "status": "rug",
+        "current_price_usd": 8.196122828855637e-07,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-13T21:21:05.288889+00:00",
+        "liquidity_usd_jetzt": 0.0465,
+        "closed_ts": "2026-12-13T21:21:05.288889+00:00",
+        "close_reason": "Liquiditaet 0.05 $ (Start 12742 $) — kein Ausstieg. Schein-PnL waere -98.7% gewesen."
       }
     ],
     "neu": [
@@ -43129,6 +43092,49 @@
         "liquidity_usd_jetzt": 134771.1815,
         "closed_ts": "2026-12-13T06:06:10.147441+00:00",
         "close_reason": "Stop-Loss erreicht (roh -22.4%)"
+      },
+      {
+        "id": "NEU-1213-060615-菜猫猫",
+        "arm": "neu",
+        "scan_idx": 507,
+        "opened_ts": "2026-12-13T06:06:15.669482+00:00",
+        "symbol": "菜猫猫",
+        "pool_address": "AfTsCMDMMCwiEN6rGzmmaR7bmAHxoiCjyVywk26Rn7ar",
+        "token_address": "8ccMSFrVgvNupfAKBrjY5nndLhgngcoHjtxP9Dk1Tw2A",
+        "entry_price_usd": 7.561932452535584e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +133.5%",
+          "1h +133.5%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 16421.8101,
+        "age_minutes": 3.2,
+        "status": "rug",
+        "current_price_usd": 0.00013926171651047555,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-13T21:21:05.288889+00:00",
+        "v2_score": 7,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
+          "301 Halter — viel fuer einen jungen Pool",
+          "RugCheck-Risiko 52 (hoch)"
+        ],
+        "v2_signale": {
+          "top10_pct": 95.31,
+          "halter": 301,
+          "telegram": false,
+          "creator_haelt": true,
+          "risiko_score": 52
+        },
+        "liquidity_usd_jetzt": 0.0058,
+        "closed_ts": "2026-12-13T21:21:05.288889+00:00",
+        "close_reason": "Liquiditaet 0.01 $ (Start 16422 $) — kein Ausstieg. Schein-PnL waere +84.2% gewesen."
       }
     ]
   }
