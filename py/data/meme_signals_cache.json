@@ -51807,5 +51807,88 @@
       "website": false,
       "beschreibung": false
     }
+  },
+  "H9ooUbvehqfHnUtWfpSw9fLoh84prs9G6BZU2Dx13UJb": {
+    "mint": "H9ooUbvehqfHnUtWfpSw9fLoh84prs9G6BZU2Dx13UJb",
+    "_ts": 1797474936.4359944,
+    "abgerufen": "2026-12-17T02:35:36.435998+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 34,
+    "rugged_flag": false,
+    "top1_pct": 80.1,
+    "top10_pct": 99.79,
+    "halter": 64,
+    "creator": "6JLthKVyiXDKCXQxwRcBfnGssfHkyki3TMQfcFNsDDiW",
+    "creator_haelt": true,
+    "creator_balance_roh": 177379816986744,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 0.04439317744920203,
+    "launchpad": "meteora_dbc",
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": false,
+      "beschreibung": false
+    }
+  },
+  "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
+    "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+    "_ts": 1797474938.2296658,
+    "abgerufen": "2026-12-17T02:35:38.229669+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 15.0,
+    "top10_pct": 46.22,
+    "halter": 2305,
+    "creator": "EXQCrLY4sot81PbVih6fvTWTuC4svRi1Rjppmq1DmrUP",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 1,
+    "graph_insider": 6,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 149417.2487586043,
+    "launchpad": "raydium_launchlab",
+    "socials": {
+      "erreichbar": true,
+      "telegram": true,
+      "twitter": true,
+      "website": true,
+      "beschreibung": true
+    }
+  },
+  "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": {
+    "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+    "_ts": 1797474942.336503,
+    "abgerufen": "2026-12-17T02:35:42.336506+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 8.13,
+    "top10_pct": 27.82,
+    "halter": 3147,
+    "creator": "GP6QpQf8RQSSKEodi1QCEyRFGrTkRvfjh32B9oS2W2z5",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 9,
+    "graph_insider": 93,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 34980.697258692395,
+    "launchpad": "pump_fun",
+    "socials": {
+      "erreichbar": false
+    }
   }
 }
