@@ -52002,5 +52002,92 @@
     "socials": {
       "erreichbar": false
     }
+  },
+  "AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump": {
+    "mint": "AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump",
+    "_ts": 1797583930.978172,
+    "abgerufen": "2026-12-18T08:52:10.978174+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 34,
+    "rugged_flag": false,
+    "top1_pct": null,
+    "top10_pct": null,
+    "halter": 0,
+    "creator": null,
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 0,
+    "launchpad": null,
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": true,
+      "beschreibung": false
+    }
+  },
+  "6u2HCanwja2na4HFW5J4natrhVhbLasNrw1sDTkhkKN5": {
+    "mint": "6u2HCanwja2na4HFW5J4natrhVhbLasNrw1sDTkhkKN5",
+    "_ts": 1797583932.6366992,
+    "abgerufen": "2026-12-18T08:52:12.636704+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 34,
+    "rugged_flag": false,
+    "top1_pct": null,
+    "top10_pct": null,
+    "halter": 0,
+    "creator": null,
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 0,
+    "launchpad": null,
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": false,
+      "beschreibung": false
+    }
+  },
+  "D45bKL1DKFY4Lvahy1jNV6hzzLwwPH2jGVcn1bTa4UaC": {
+    "mint": "D45bKL1DKFY4Lvahy1jNV6hzzLwwPH2jGVcn1bTa4UaC",
+    "_ts": 1797583935.6311822,
+    "abgerufen": "2026-12-18T08:52:15.631185+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 34,
+    "rugged_flag": false,
+    "top1_pct": null,
+    "top10_pct": null,
+    "halter": 0,
+    "creator": null,
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 0,
+    "launchpad": null,
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": true,
+      "beschreibung": false
+    }
   }
 }
