@@ -1,64 +1,11 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 521,
-  "last_scan": "2026-12-18T08:52:00.496590+00:00",
+  "scans": 522,
+  "last_scan": "2026-12-18T15:41:52.035679+00:00",
   "offen": {
-    "kontrolle": [
-      {
-        "id": "KON-1218-085200-RAGEBAIT",
-        "arm": "kontrolle",
-        "scan_idx": 520,
-        "opened_ts": "2026-12-18T08:52:00.496590+00:00",
-        "symbol": "RAGEBAIT",
-        "pool_address": "2ckze4xZHosUWKj1WfgWqEfpp5xRQk4gnCgoR8Zr5TkL",
-        "token_address": "D45bKL1DKFY4Lvahy1jNV6hzzLwwPH2jGVcn1bTa4UaC",
-        "entry_price_usd": 4.185697797837884e-05,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +7.5%",
-          "1h +32.5%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 13500.5547,
-        "age_minutes": 2.7,
-        "status": "open",
-        "current_price_usd": 4.185697797837884e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
-    "alt": [
-      {
-        "id": "ALT-1218-085200-BOB",
-        "arm": "alt",
-        "scan_idx": 520,
-        "opened_ts": "2026-12-18T08:52:00.496590+00:00",
-        "symbol": "BOB",
-        "pool_address": "94Mgh6HG7vx8ruAXTqjGRs9YauJAf1KiTAnaGmdvSiVW",
-        "token_address": "6u2HCanwja2na4HFW5J4natrhVhbLasNrw1sDTkhkKN5",
-        "entry_price_usd": 1.9000462583337454e-05,
-        "score": 8,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +93.7%",
-          "1h +121.2%",
-          "Buy-Ratio 60%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 15123.6378,
-        "age_minutes": 2.7,
-        "status": "open",
-        "current_price_usd": 1.9000462583337454e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
+    "kontrolle": [],
+    "alt": [],
     "neu": []
   },
   "geschlossen": {
@@ -14057,6 +14004,34 @@
         "liquidity_usd_jetzt": 1219.047,
         "closed_ts": "2026-12-17T23:31:11.269780+00:00",
         "close_reason": "Stop-Loss erreicht (roh -96.2%)"
+      },
+      {
+        "id": "KON-1218-085200-RAGEBAIT",
+        "arm": "kontrolle",
+        "scan_idx": 520,
+        "opened_ts": "2026-12-18T08:52:00.496590+00:00",
+        "symbol": "RAGEBAIT",
+        "pool_address": "2ckze4xZHosUWKj1WfgWqEfpp5xRQk4gnCgoR8Zr5TkL",
+        "token_address": "D45bKL1DKFY4Lvahy1jNV6hzzLwwPH2jGVcn1bTa4UaC",
+        "entry_price_usd": 4.185697797837884e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +7.5%",
+          "1h +32.5%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 13500.5547,
+        "age_minutes": 2.7,
+        "status": "tp",
+        "current_price_usd": 0.00011092670236386724,
+        "pnl_pct": 25.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-18T15:41:48.841267+00:00",
+        "liquidity_usd_jetzt": 22717.3616,
+        "closed_ts": "2026-12-18T15:41:48.841267+00:00",
+        "close_reason": "Take-Profit erreicht (roh +165.0%)"
       }
     ],
     "alt": [
@@ -28720,6 +28695,35 @@
         "liquidity_usd_jetzt": 3812.7428,
         "closed_ts": "2026-12-17T23:31:11.269780+00:00",
         "close_reason": "Stop-Loss erreicht (roh -36.5%)"
+      },
+      {
+        "id": "ALT-1218-085200-BOB",
+        "arm": "alt",
+        "scan_idx": 520,
+        "opened_ts": "2026-12-18T08:52:00.496590+00:00",
+        "symbol": "BOB",
+        "pool_address": "94Mgh6HG7vx8ruAXTqjGRs9YauJAf1KiTAnaGmdvSiVW",
+        "token_address": "6u2HCanwja2na4HFW5J4natrhVhbLasNrw1sDTkhkKN5",
+        "entry_price_usd": 1.9000462583337454e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +93.7%",
+          "1h +121.2%",
+          "Buy-Ratio 60%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 15123.6378,
+        "age_minutes": 2.7,
+        "status": "rug",
+        "current_price_usd": 3.639188585110416e-05,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-18T15:41:48.841267+00:00",
+        "liquidity_usd_jetzt": 3.28816452e-07,
+        "closed_ts": "2026-12-18T15:41:48.841267+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 15124 $) — kein Ausstieg. Schein-PnL waere +91.5% gewesen."
       }
     ],
     "neu": [
