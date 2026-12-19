@@ -52089,5 +52089,80 @@
       "website": true,
       "beschreibung": false
     }
+  },
+  "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump": {
+    "mint": "6PJLmFrzYhrqeaUr8FeHtrz9rNvDhyFfANCdvpSbpump",
+    "_ts": 1797706294.2169266,
+    "abgerufen": "2026-12-19T18:51:34.216928+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 17.43,
+    "top10_pct": 31.41,
+    "halter": 687,
+    "creator": "ARLFS4p74bCZpWzjsTed2YtSUUP2byUB3vmtLaHjFFbi",
+    "creator_haelt": true,
+    "creator_balance_roh": 84904275178,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 10804.365814124769,
+    "launchpad": "pump_fun",
+    "socials": {
+      "erreichbar": false
+    }
+  },
+  "7TtowohYCWySbu7QeTdah7WZahsZ8eLv2X9FYv4nFHKK": {
+    "mint": "7TtowohYCWySbu7QeTdah7WZahsZ8eLv2X9FYv4nFHKK",
+    "_ts": 1797706295.7507656,
+    "abgerufen": "2026-12-19T18:51:35.750771+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 52,
+    "rugged_flag": false,
+    "top1_pct": 91.4,
+    "top10_pct": 94.1,
+    "halter": 244,
+    "creator": "A2jjpiFPLMGeZ368vUVU5GCvwRukc377Mroas6tT14k7",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 35710.419990581824,
+    "launchpad": null,
+    "socials": {
+      "erreichbar": false
+    }
+  },
+  "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": {
+    "mint": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
+    "_ts": 1797706298.743458,
+    "abgerufen": "2026-12-19T18:51:38.743461+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 9.53,
+    "top10_pct": 30.99,
+    "halter": 6412,
+    "creator": "6WYDHxS3fejHQgGFEWA7Xd6MrvM7Ct1VdKZKViKck23s",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 10,
+    "graph_insider": 168,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 34173.64486010503,
+    "launchpad": "pump_fun",
+    "socials": {
+      "erreichbar": false
+    }
   }
 }
