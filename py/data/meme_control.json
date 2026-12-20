@@ -1,37 +1,11 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 532,
-  "last_scan": "2026-12-20T16:14:45.356866+00:00",
+  "scans": 533,
+  "last_scan": "2026-12-20T20:11:47.419343+00:00",
   "offen": {
     "kontrolle": [],
-    "alt": [
-      {
-        "id": "ALT-1220-111118-FuckDari",
-        "arm": "alt",
-        "scan_idx": 530,
-        "opened_ts": "2026-12-20T11:11:18.541510+00:00",
-        "symbol": "FuckDario",
-        "pool_address": "Gw98V2NyCDvpQD9zsRrA3wok1SvHmKnrNMDo8LvjUC2c",
-        "token_address": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
-        "entry_price_usd": 2.372246304929318e-05,
-        "score": 6,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "Buy-Ratio 66%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 9144.3003,
-        "age_minutes": 3.0,
-        "status": "open",
-        "current_price_usd": 2.2736309303623276e-05,
-        "pnl_pct": -4.16,
-        "unknown_strikes": 0,
-        "letzte_pruefung": "2026-12-20T16:14:42.431826+00:00",
-        "liquidity_usd_jetzt": 9049.4142
-      }
-    ],
+    "alt": [],
     "neu": []
   },
   "geschlossen": {
@@ -28836,6 +28810,33 @@
         "liquidity_usd_jetzt": 7.63777647732816e-05,
         "closed_ts": "2026-12-19T21:59:52.324322+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 35796 $) — kein Ausstieg. Schein-PnL waere +48.3% gewesen."
+      },
+      {
+        "id": "ALT-1220-111118-FuckDari",
+        "arm": "alt",
+        "scan_idx": 530,
+        "opened_ts": "2026-12-20T11:11:18.541510+00:00",
+        "symbol": "FuckDario",
+        "pool_address": "Gw98V2NyCDvpQD9zsRrA3wok1SvHmKnrNMDo8LvjUC2c",
+        "token_address": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
+        "entry_price_usd": 2.372246304929318e-05,
+        "score": 6,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "Buy-Ratio 66%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 9144.3003,
+        "age_minutes": 3.0,
+        "status": "sl",
+        "current_price_usd": 1.2385309014569747e-05,
+        "pnl_pct": -15.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-20T20:11:47.056406+00:00",
+        "liquidity_usd_jetzt": 6550.6142,
+        "closed_ts": "2026-12-20T20:11:47.056406+00:00",
+        "close_reason": "Stop-Loss erreicht (roh -47.8%)"
       }
     ],
     "neu": [
