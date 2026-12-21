@@ -1,31 +1,31 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 536,
-  "last_scan": "2026-12-21T09:42:09.356206+00:00",
+  "scans": 537,
+  "last_scan": "2026-12-21T19:28:35.732663+00:00",
   "offen": {
     "kontrolle": [
       {
-        "id": "KON-1221-094209-MIRIN",
+        "id": "KON-1221-192835-GRAB",
         "arm": "kontrolle",
-        "scan_idx": 535,
-        "opened_ts": "2026-12-21T09:42:09.356206+00:00",
-        "symbol": "MIRIN",
-        "pool_address": "3x4ahQmF9oaWvaqiTRmssNkh643XEZhJsSAoYQU1PZBV",
-        "token_address": "D7Phk4FPgABXjhg1sShhf365ngknjvsLJ5CqAprGBr3G",
-        "entry_price_usd": 2.5748294061605583e-05,
+        "scan_idx": 536,
+        "opened_ts": "2026-12-21T19:28:35.732663+00:00",
+        "symbol": "GRAB",
+        "pool_address": "8zutbs1S7gNJvLej2SP4MgVTGsouJyaSF7FMSxna9mKw",
+        "token_address": "FNJHncKNJ6CA1CHPVgf4DkBNywQb5ukyRxGReuFsY9h7",
+        "entry_price_usd": 9.959023814467526e-06,
         "score": 7,
         "signals": [
           "Alter<1h",
           "Volumen-Beschleunigung",
-          "5m +37.4%",
-          "1h +75.5%",
+          "5m +49.5%",
+          "1h +49.5%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 7871.8377,
-        "age_minutes": 3.0,
+        "liquidity_usd": 13615.8133,
+        "age_minutes": 2.5,
         "status": "open",
-        "current_price_usd": 2.5748294061605583e-05,
+        "current_price_usd": 9.959023814467526e-06,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
@@ -33,71 +33,32 @@
     ],
     "alt": [
       {
-        "id": "ALT-1221-094209-YOKAI",
+        "id": "ALT-1221-192835-GIB",
         "arm": "alt",
-        "scan_idx": 535,
-        "opened_ts": "2026-12-21T09:42:09.356206+00:00",
-        "symbol": "YOKAI",
-        "pool_address": "4QhzKmHhRMsRJ5vVM71ngDMKZ7zi2u39J12yeJvXimiH",
-        "token_address": "7p3WN5E36RNB6fxXXpT993Psh4HLy78jKZXjw64X9PQs",
-        "entry_price_usd": 1.5270856235752074e-05,
-        "score": 8,
+        "scan_idx": 536,
+        "opened_ts": "2026-12-21T19:28:35.732663+00:00",
+        "symbol": "GIB",
+        "pool_address": "DtfkjgBWYQAej6KRGEkDByjKNPkKc6G88VKgk2mVyRoS",
+        "token_address": "6QbstzdvmnqzfhD4ZzPeLsWHPDn1tfUnoq8HwaK3TrVd",
+        "entry_price_usd": 1.0334139086513812e-05,
+        "score": 7,
         "signals": [
           "Alter<1h",
           "Volumen-Beschleunigung",
-          "5m +26.1%",
-          "1h +26.1%",
-          "Buy-Ratio 65%",
+          "5m +28.6%",
+          "1h +28.6%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 25693.4174,
-        "age_minutes": 2.2,
+        "liquidity_usd": 17818.7438,
+        "age_minutes": 2.6,
         "status": "open",
-        "current_price_usd": 1.5270856235752074e-05,
+        "current_price_usd": 1.0334139086513812e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
       }
     ],
-    "neu": [
-      {
-        "id": "NEU-1221-094209-Cheese",
-        "arm": "neu",
-        "scan_idx": 535,
-        "opened_ts": "2026-12-21T09:42:09.356206+00:00",
-        "symbol": "Cheese",
-        "pool_address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
-        "token_address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-        "entry_price_usd": 0.0006510028031014683,
-        "score": 2,
-        "signals": [
-          "5m +2.9%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 55392.2162,
-        "age_minutes": 936.0,
-        "status": "open",
-        "current_price_usd": 0.0006510028031014683,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
-        "v2_score": 6,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "Website vorhanden",
-          "Top-10 nur 24 % bei reifem Token",
-          "5675 Halter",
-          "10 Insider-Netzwerke"
-        ],
-        "v2_signale": {
-          "top10_pct": 24.49,
-          "halter": 5675,
-          "telegram": false,
-          "creator_haelt": false,
-          "risiko_score": 1
-        }
-      }
-    ]
+    "neu": []
   },
   "geschlossen": {
     "kontrolle": [
@@ -14208,6 +14169,34 @@
         "liquidity_usd_jetzt": 0.001711611453,
         "closed_ts": "2026-12-21T02:41:57.276064+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 13078 $) — kein Ausstieg. Schein-PnL waere -99.1% gewesen."
+      },
+      {
+        "id": "KON-1221-094209-MIRIN",
+        "arm": "kontrolle",
+        "scan_idx": 535,
+        "opened_ts": "2026-12-21T09:42:09.356206+00:00",
+        "symbol": "MIRIN",
+        "pool_address": "3x4ahQmF9oaWvaqiTRmssNkh643XEZhJsSAoYQU1PZBV",
+        "token_address": "D7Phk4FPgABXjhg1sShhf365ngknjvsLJ5CqAprGBr3G",
+        "entry_price_usd": 2.5748294061605583e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +37.4%",
+          "1h +75.5%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 7871.8377,
+        "age_minutes": 3.0,
+        "status": "rug",
+        "current_price_usd": 4.857601823371404e-05,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-21T19:28:29.689338+00:00",
+        "liquidity_usd_jetzt": 0.002005587695,
+        "closed_ts": "2026-12-21T19:28:29.689338+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 7872 $) — kein Ausstieg. Schein-PnL waere +88.7% gewesen."
       }
     ],
     "alt": [
@@ -28985,6 +28974,35 @@
         "liquidity_usd_jetzt": 17093.6947,
         "closed_ts": "2026-12-21T02:41:57.276064+00:00",
         "close_reason": "Take-Profit erreicht (roh +65.0%)"
+      },
+      {
+        "id": "ALT-1221-094209-YOKAI",
+        "arm": "alt",
+        "scan_idx": 535,
+        "opened_ts": "2026-12-21T09:42:09.356206+00:00",
+        "symbol": "YOKAI",
+        "pool_address": "4QhzKmHhRMsRJ5vVM71ngDMKZ7zi2u39J12yeJvXimiH",
+        "token_address": "7p3WN5E36RNB6fxXXpT993Psh4HLy78jKZXjw64X9PQs",
+        "entry_price_usd": 1.5270856235752074e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +26.1%",
+          "1h +26.1%",
+          "Buy-Ratio 65%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 25693.4174,
+        "age_minutes": 2.2,
+        "status": "rug",
+        "current_price_usd": 1.971035576381259e-05,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-21T19:28:29.689338+00:00",
+        "liquidity_usd_jetzt": 2.914032891e-05,
+        "closed_ts": "2026-12-21T19:28:29.689338+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 25693 $) — kein Ausstieg. Schein-PnL waere +29.1% gewesen."
       }
     ],
     "neu": [
@@ -43859,6 +43877,46 @@
         "liquidity_usd_jetzt": 143894.7548,
         "closed_ts": "2026-12-17T08:54:05.529373+00:00",
         "close_reason": "Stop-Loss erreicht (roh -15.1%)"
+      },
+      {
+        "id": "NEU-1221-094209-Cheese",
+        "arm": "neu",
+        "scan_idx": 535,
+        "opened_ts": "2026-12-21T09:42:09.356206+00:00",
+        "symbol": "Cheese",
+        "pool_address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
+        "token_address": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+        "entry_price_usd": 0.0006510028031014683,
+        "score": 2,
+        "signals": [
+          "5m +2.9%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 55392.2162,
+        "age_minutes": 936.0,
+        "status": "tp",
+        "current_price_usd": 0.0010218623379936167,
+        "pnl_pct": 25.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-21T19:28:29.689338+00:00",
+        "v2_score": 6,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Top-10 nur 24 % bei reifem Token",
+          "5675 Halter",
+          "10 Insider-Netzwerke"
+        ],
+        "v2_signale": {
+          "top10_pct": 24.49,
+          "halter": 5675,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        },
+        "liquidity_usd_jetzt": 69657.6106,
+        "closed_ts": "2026-12-21T19:28:29.689338+00:00",
+        "close_reason": "Take-Profit erreicht (roh +57.0%)"
       }
     ]
   }
