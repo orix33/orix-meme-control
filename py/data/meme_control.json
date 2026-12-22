@@ -1,11 +1,111 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 539,
-  "last_scan": "2026-12-22T08:43:30.371893+00:00",
+  "scans": 540,
+  "last_scan": "2026-12-22T16:12:47.056422+00:00",
   "offen": {
-    "kontrolle": [],
-    "alt": [],
+    "kontrolle": [
+      {
+        "id": "KON-1222-161247-GNCE",
+        "arm": "kontrolle",
+        "scan_idx": 539,
+        "opened_ts": "2026-12-22T16:12:47.056422+00:00",
+        "symbol": "GNCE",
+        "pool_address": "5XCFvptsiex3B6mCXP253m2PEEZzk1L47DkwwXT4Zv9W",
+        "token_address": "B4cezoXvHkZwR6VofLQTpUbjhhD63vFL8txP7JhcUoz",
+        "entry_price_usd": 3.5402549552955284e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +2.4%",
+          "Buy-Ratio 70%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 64716.1826,
+        "age_minutes": 1.7,
+        "status": "open",
+        "current_price_usd": 3.5402549552955284e-05,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      },
+      {
+        "id": "KON-1222-161247-Grinch",
+        "arm": "kontrolle",
+        "scan_idx": 539,
+        "opened_ts": "2026-12-22T16:12:47.056422+00:00",
+        "symbol": "Grinch",
+        "pool_address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+        "token_address": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+        "entry_price_usd": 0.0006602200768803428,
+        "score": 3,
+        "signals": [
+          "Alter<6h",
+          "Buy-Ratio 63%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 58335.349,
+        "age_minutes": 246.9,
+        "status": "open",
+        "current_price_usd": 0.0006602200768803428,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "alt": [
+      {
+        "id": "ALT-1222-161247-pigeons",
+        "arm": "alt",
+        "scan_idx": 539,
+        "opened_ts": "2026-12-22T16:12:47.056422+00:00",
+        "symbol": "pigeons",
+        "pool_address": "3hiYPpKeYxXDToZwoFXgXFKpZgDHhX15kH99NoAykDyy",
+        "token_address": "5z7ua78hFTrbvn4bjNnUFWFUPUBudbifxe28d1Kepump",
+        "entry_price_usd": 8.936385768724885e-06,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +207.5%",
+          "1h +207.5%",
+          "Buy-Ratio 63%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 3943.3031,
+        "age_minutes": 2.0,
+        "status": "open",
+        "current_price_usd": 8.936385768724885e-06,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      },
+      {
+        "id": "ALT-1222-161247-care",
+        "arm": "alt",
+        "scan_idx": 539,
+        "opened_ts": "2026-12-22T16:12:47.056422+00:00",
+        "symbol": "care",
+        "pool_address": "GsDGJzYMrxZDFkXDop1xVcYzyM2LZymVGMAvxzXKVSUP",
+        "token_address": "FRgP2xRp9gUVNH1727D1ZjNdAJop2hnaKqeyQxYDDWyv",
+        "entry_price_usd": 2.7135156199895182e-06,
+        "score": 6,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "Buy-Ratio 63%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 2729.3417,
+        "age_minutes": 2.1,
+        "status": "open",
+        "current_price_usd": 2.7135156199895182e-06,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
     "neu": []
   },
   "geschlossen": {
