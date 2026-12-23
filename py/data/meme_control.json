@@ -1,12 +1,183 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 543,
-  "last_scan": "2026-12-23T07:54:05.617650+00:00",
+  "scans": 544,
+  "last_scan": "2026-12-23T15:41:20.458917+00:00",
   "offen": {
-    "kontrolle": [],
-    "alt": [],
-    "neu": []
+    "kontrolle": [
+      {
+        "id": "KON-1223-154120-Qavvi",
+        "arm": "kontrolle",
+        "scan_idx": 543,
+        "opened_ts": "2026-12-23T15:41:20.458917+00:00",
+        "symbol": "Qavvi",
+        "pool_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+        "token_address": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+        "entry_price_usd": 0.0006745402716257288,
+        "score": 3,
+        "signals": [
+          "1h +15.8%",
+          "Buy-Ratio 72%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 58818.5499,
+        "age_minutes": 1311.5,
+        "status": "open",
+        "current_price_usd": 0.0006745402716257288,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      },
+      {
+        "id": "KON-1223-154120-SYRUP",
+        "arm": "kontrolle",
+        "scan_idx": 543,
+        "opened_ts": "2026-12-23T15:41:20.458917+00:00",
+        "symbol": "SYRUP",
+        "pool_address": "Gw2KvE4sEzup2FcP2dDAUTsWPeXHvkPiLeUAxjY8N2fK",
+        "token_address": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
+        "entry_price_usd": 0.00014755786260359224,
+        "score": 3,
+        "signals": [
+          "Volumen-Beschleunigung",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 27509.6415,
+        "age_minutes": 1188.2,
+        "status": "open",
+        "current_price_usd": 0.00014755786260359224,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "alt": [
+      {
+        "id": "ALT-1223-154120-Pillino",
+        "arm": "alt",
+        "scan_idx": 543,
+        "opened_ts": "2026-12-23T15:41:20.458917+00:00",
+        "symbol": "Pillino",
+        "pool_address": "3g6no5Xq45UkHzdktgEfE4w76QFGsBoSaQvkNBKSEfMN",
+        "token_address": "BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump",
+        "entry_price_usd": 1.1527735607160197e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +115.3%",
+          "1h +115.3%",
+          "Buy-Ratio 61%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 5861.851,
+        "age_minutes": 2.8,
+        "status": "open",
+        "current_price_usd": 1.1527735607160197e-05,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      },
+      {
+        "id": "ALT-1223-154120-GUAC",
+        "arm": "alt",
+        "scan_idx": 543,
+        "opened_ts": "2026-12-23T15:41:20.458917+00:00",
+        "symbol": "GUAC",
+        "pool_address": "23jeAqh57mi9Lt2pTqW6CP6ZcdjAJm8dHzjdwjwLcQZU",
+        "token_address": "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR",
+        "entry_price_usd": 7.705018794157939e-09,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +6.3%",
+          "1h +6.3%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 29474.069,
+        "age_minutes": 2.6,
+        "status": "open",
+        "current_price_usd": 7.705018794157939e-09,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "neu": [
+      {
+        "id": "NEU-1223-154120-USFF",
+        "arm": "neu",
+        "scan_idx": 543,
+        "opened_ts": "2026-12-23T15:41:20.458917+00:00",
+        "symbol": "USFF",
+        "pool_address": "8hAU7ENPLvmwMByXqXX4avAPaZzFdxS9KxEUZPSn55b2",
+        "token_address": "47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump",
+        "entry_price_usd": 0.307171874539416,
+        "score": 5,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 93263.389,
+        "age_minutes": 1.7,
+        "status": "open",
+        "current_price_usd": 0.307171874539416,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null,
+        "v2_score": 4,
+        "v2_warum": [
+          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
+          "4216 Halter — viel fuer einen jungen Pool",
+          "RugCheck-Risiko 54 (hoch)"
+        ],
+        "v2_signale": {
+          "top10_pct": 0.63,
+          "halter": 4216,
+          "telegram": false,
+          "creator_haelt": true,
+          "risiko_score": 54
+        }
+      },
+      {
+        "id": "NEU-1223-154120-USQR",
+        "arm": "neu",
+        "scan_idx": 543,
+        "opened_ts": "2026-12-23T15:41:20.458917+00:00",
+        "symbol": "USQR",
+        "pool_address": "8bihSGURifZbMk5ZnJkvVMFJ3TNAbrHjVnQJozKrhWJ4",
+        "token_address": "CpaAcEsGx2crfLE6W8Pk65EqmATXkDeLJXTfe4Qkpump",
+        "entry_price_usd": 0.40924742186134117,
+        "score": 5,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 387906.0902,
+        "age_minutes": 1.8,
+        "status": "open",
+        "current_price_usd": 0.40924742186134117,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null,
+        "v2_score": 4,
+        "v2_warum": [
+          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
+          "4226 Halter — viel fuer einen jungen Pool",
+          "RugCheck-Risiko 54 (hoch)"
+        ],
+        "v2_signale": {
+          "top10_pct": 0.61,
+          "halter": 4226,
+          "telegram": false,
+          "creator_haelt": true,
+          "risiko_score": 54
+        }
+      }
+    ]
   },
   "geschlossen": {
     "kontrolle": [
