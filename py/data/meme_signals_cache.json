@@ -54030,5 +54030,84 @@
     "socials": {
       "erreichbar": false
     }
+  },
+  "8QWWcQaopyShNvpMYTppFgkD4VPkxu4U8EiobPUApump": {
+    "mint": "8QWWcQaopyShNvpMYTppFgkD4VPkxu4U8EiobPUApump",
+    "_ts": 1798414918.4279053,
+    "abgerufen": "2026-12-27T23:41:58.427907+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 54,
+    "rugged_flag": false,
+    "top1_pct": 4.98,
+    "top10_pct": 5.46,
+    "halter": 5413,
+    "creator": "J3p3gZombfEG6jBzJG9tFoXYN5szTRa1wxSH81PvJSVr",
+    "creator_haelt": true,
+    "creator_balance_roh": 49812480835725,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 2305872.660763861,
+    "launchpad": "pump_fun",
+    "socials": {
+      "erreichbar": false
+    }
+  },
+  "8seyq2rVBiaYfvAXabLL3n4PfxRE2w2xmcpFUT2B5QTi": {
+    "mint": "8seyq2rVBiaYfvAXabLL3n4PfxRE2w2xmcpFUT2B5QTi",
+    "_ts": 1798414920.015231,
+    "abgerufen": "2026-12-27T23:42:00.015234+00:00",
+    "vollstaendig": true,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 52,
+    "rugged_flag": false,
+    "top1_pct": 73.88,
+    "top10_pct": 90.74,
+    "halter": 162,
+    "creator": "GEZSJCGPQFqpKfnqSqppB492LWZnx3PAS1cgTSJgaHPm",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 0,
+    "graph_insider": 0,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 16438.452135760195,
+    "launchpad": null,
+    "socials": {
+      "erreichbar": true,
+      "telegram": false,
+      "twitter": true,
+      "website": true,
+      "beschreibung": false
+    }
+  },
+  "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
+    "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+    "_ts": 1798414923.0333846,
+    "abgerufen": "2026-12-27T23:42:03.033387+00:00",
+    "vollstaendig": false,
+    "rugcheck_zustand": "ok",
+    "risiko_score": 1,
+    "rugged_flag": false,
+    "top1_pct": 8.23,
+    "top10_pct": 27.04,
+    "halter": 4435,
+    "creator": "WLHv2UAZm6z4KyaaELi5pjdbJh6RESMva1Rnn8pJVVh",
+    "creator_haelt": false,
+    "creator_balance_roh": 0,
+    "insider_netzwerke": 2,
+    "graph_insider": 15,
+    "mint_authority": false,
+    "freeze_authority": false,
+    "lp_locked_pct": null,
+    "liquiditaet_rugcheck": 35212.64515108005,
+    "launchpad": "raydium_launchlab",
+    "socials": {
+      "erreichbar": false
+    }
   }
 }
