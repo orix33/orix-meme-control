@@ -1,32 +1,28 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 564,
-  "last_scan": "2026-12-28T03:20:29.334411+00:00",
+  "scans": 565,
+  "last_scan": "2026-12-28T11:58:33.086858+00:00",
   "offen": {
     "kontrolle": [
       {
-        "id": "KON-1228-032029-QGOAT",
+        "id": "KON-1228-115833-2027",
         "arm": "kontrolle",
-        "scan_idx": 563,
-        "opened_ts": "2026-12-28T03:20:29.334411+00:00",
-        "symbol": "QGOAT",
-        "pool_address": "EzoDFpfP8dWiMgJhe5uJJNK9JFq92MTv9MFPHk5CCjfd",
-        "token_address": "3yMfobZZwv4KCEsNNLB1bgFNvRDCzqRPM7NwjxdpNbpM",
-        "entry_price_usd": 1.4832915263816092e-05,
-        "score": 8,
+        "scan_idx": 564,
+        "opened_ts": "2026-12-28T11:58:33.086858+00:00",
+        "symbol": "2027",
+        "pool_address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
+        "token_address": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+        "entry_price_usd": 0.0004108901466318525,
+        "score": 2,
         "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +18.7%",
-          "1h +18.7%",
-          "Buy-Ratio 63%",
+          "Buy-Ratio 70%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 26036.1807,
-        "age_minutes": 3.1,
+        "liquidity_usd": 46385.4772,
+        "age_minutes": 495.5,
         "status": "open",
-        "current_price_usd": 1.4832915263816092e-05,
+        "current_price_usd": 0.0004108901466318525,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
@@ -34,74 +30,33 @@
     ],
     "alt": [
       {
-        "id": "ALT-1228-032029-ALP",
+        "id": "ALT-1228-115833-Crcduk",
         "arm": "alt",
-        "scan_idx": 563,
-        "opened_ts": "2026-12-28T03:20:29.334411+00:00",
-        "symbol": "ALP",
-        "pool_address": "CzQhuNdnXgWWqgYGgLXVA6V17vhy4CWrCbzyMgiWWoTd",
-        "token_address": "3f5a3BCgxRv9ff5kwYvkH7QZiQXYRo7WCz7Y1JTCeFb1",
-        "entry_price_usd": 8.396139101772937e-06,
+        "scan_idx": 564,
+        "opened_ts": "2026-12-28T11:58:33.086858+00:00",
+        "symbol": "Crcduk",
+        "pool_address": "C5VUtSRzPgVbbywf35HjwQ9YaQKD4jwDa7Fmz3rERd8k",
+        "token_address": "AueDCpxkC2g7Rp8HtHheaQmMEapgS921vVfG2iggbonk",
+        "entry_price_usd": 0.01668094702077287,
         "score": 8,
         "signals": [
           "Alter<1h",
           "Volumen-Beschleunigung",
-          "5m +34.7%",
-          "1h +34.7%",
-          "Buy-Ratio 74%",
+          "5m +158.9%",
+          "1h +158.9%",
+          "Buy-Ratio 79%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 13132.8385,
-        "age_minutes": 3.3,
+        "liquidity_usd": 39603.6066,
+        "age_minutes": 3.5,
         "status": "open",
-        "current_price_usd": 8.396139101772937e-06,
+        "current_price_usd": 0.01668094702077287,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
       }
     ],
-    "neu": [
-      {
-        "id": "NEU-1228-032029-DROP",
-        "arm": "neu",
-        "scan_idx": 563,
-        "opened_ts": "2026-12-28T03:20:29.334411+00:00",
-        "symbol": "DROP",
-        "pool_address": "A6neMTn5pjK6Zkvhie2cR4rCpoYvdCbx5L3LB2UfJ7dB",
-        "token_address": "BVKmkvhR25EtirCqwWAdrsjqv3qXfqKLrYgWiJDo6CYU",
-        "entry_price_usd": 4.2073064289487655e-05,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +19.2%",
-          "1h +19.2%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 14085.316,
-        "age_minutes": 2.8,
-        "status": "open",
-        "current_price_usd": 4.2073064289487655e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
-        "v2_score": 5,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "Website vorhanden",
-          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
-          "141 Halter (jung)",
-          "RugCheck-Risiko 34 (hoch)"
-        ],
-        "v2_signale": {
-          "top10_pct": 99.17,
-          "halter": 141,
-          "telegram": false,
-          "creator_haelt": true,
-          "risiko_score": 34
-        }
-      }
-    ]
+    "neu": []
   },
   "geschlossen": {
     "kontrolle": [
@@ -14671,6 +14626,35 @@
         "liquidity_usd_jetzt": 22365.3708,
         "closed_ts": "2026-12-28T03:20:23.982291+00:00",
         "close_reason": "Stop-Loss erreicht (roh -54.9%)"
+      },
+      {
+        "id": "KON-1228-032029-QGOAT",
+        "arm": "kontrolle",
+        "scan_idx": 563,
+        "opened_ts": "2026-12-28T03:20:29.334411+00:00",
+        "symbol": "QGOAT",
+        "pool_address": "EzoDFpfP8dWiMgJhe5uJJNK9JFq92MTv9MFPHk5CCjfd",
+        "token_address": "3yMfobZZwv4KCEsNNLB1bgFNvRDCzqRPM7NwjxdpNbpM",
+        "entry_price_usd": 1.4832915263816092e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +18.7%",
+          "1h +18.7%",
+          "Buy-Ratio 63%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 26036.1807,
+        "age_minutes": 3.1,
+        "status": "rug",
+        "current_price_usd": 1.2016257941130111e-08,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-28T11:58:27.388867+00:00",
+        "liquidity_usd_jetzt": 5.22324226494849e-05,
+        "closed_ts": "2026-12-28T11:58:27.388867+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 26036 $) — kein Ausstieg. Schein-PnL waere -99.9% gewesen."
       }
     ],
     "alt": [
@@ -29924,6 +29908,35 @@
         "liquidity_usd_jetzt": 0.1717,
         "closed_ts": "2026-12-28T03:20:23.982291+00:00",
         "close_reason": "Liquiditaet 0.17 $ (Start 239761 $) — kein Ausstieg. Schein-PnL waere -0.0% gewesen."
+      },
+      {
+        "id": "ALT-1228-032029-ALP",
+        "arm": "alt",
+        "scan_idx": 563,
+        "opened_ts": "2026-12-28T03:20:29.334411+00:00",
+        "symbol": "ALP",
+        "pool_address": "CzQhuNdnXgWWqgYGgLXVA6V17vhy4CWrCbzyMgiWWoTd",
+        "token_address": "3f5a3BCgxRv9ff5kwYvkH7QZiQXYRo7WCz7Y1JTCeFb1",
+        "entry_price_usd": 8.396139101772937e-06,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +34.7%",
+          "1h +34.7%",
+          "Buy-Ratio 74%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 13132.8385,
+        "age_minutes": 3.3,
+        "status": "rug",
+        "current_price_usd": 4.432751175310433e-06,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-28T11:58:27.388867+00:00",
+        "liquidity_usd_jetzt": 0.001172815041,
+        "closed_ts": "2026-12-28T11:58:27.388867+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 13133 $) — kein Ausstieg. Schein-PnL waere -47.2% gewesen."
       }
     ],
     "neu": [
@@ -45337,6 +45350,49 @@
         "liquidity_usd_jetzt": 7.328524426e-06,
         "closed_ts": "2026-12-28T03:20:23.982291+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 14827 $) — kein Ausstieg. Schein-PnL waere +26.9% gewesen."
+      },
+      {
+        "id": "NEU-1228-032029-DROP",
+        "arm": "neu",
+        "scan_idx": 563,
+        "opened_ts": "2026-12-28T03:20:29.334411+00:00",
+        "symbol": "DROP",
+        "pool_address": "A6neMTn5pjK6Zkvhie2cR4rCpoYvdCbx5L3LB2UfJ7dB",
+        "token_address": "BVKmkvhR25EtirCqwWAdrsjqv3qXfqKLrYgWiJDo6CYU",
+        "entry_price_usd": 4.2073064289487655e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +19.2%",
+          "1h +19.2%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 14085.316,
+        "age_minutes": 2.8,
+        "status": "rug",
+        "current_price_usd": 4.47845545889442e-06,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-28T11:58:27.388867+00:00",
+        "v2_score": 5,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
+          "141 Halter (jung)",
+          "RugCheck-Risiko 34 (hoch)"
+        ],
+        "v2_signale": {
+          "top10_pct": 99.17,
+          "halter": 141,
+          "telegram": false,
+          "creator_haelt": true,
+          "risiko_score": 34
+        },
+        "liquidity_usd_jetzt": 0.000648463343720134,
+        "closed_ts": "2026-12-28T11:58:27.388867+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 14085 $) — kein Ausstieg. Schein-PnL waere -89.4% gewesen."
       }
     ]
   }
