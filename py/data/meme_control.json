@@ -1,11 +1,64 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 569,
-  "last_scan": "2026-12-29T20:42:58.376451+00:00",
+  "scans": 570,
+  "last_scan": "2026-12-30T01:39:00.527413+00:00",
   "offen": {
-    "kontrolle": [],
-    "alt": [],
+    "kontrolle": [
+      {
+        "id": "KON-1230-013900-2028",
+        "arm": "kontrolle",
+        "scan_idx": 569,
+        "opened_ts": "2026-12-30T01:39:00.527413+00:00",
+        "symbol": "2028",
+        "pool_address": "Cz9MRQwSsjKo5a5v8HuKqN6i63x3prktnrxDVP5AYPw4",
+        "token_address": "HNcDqaDf9QRh4i39XTxExbNhdG4BjzM889UTwR9gBBxT",
+        "entry_price_usd": 3.939010977497306e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +186.8%",
+          "1h +186.8%",
+          "Buy-Ratio 62%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 27796.1469,
+        "age_minutes": 1.9,
+        "status": "open",
+        "current_price_usd": 3.939010977497306e-05,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "alt": [
+      {
+        "id": "ALT-1230-013900-佛摸",
+        "arm": "alt",
+        "scan_idx": 569,
+        "opened_ts": "2026-12-30T01:39:00.527413+00:00",
+        "symbol": "佛摸",
+        "pool_address": "Dp2ZdAtHDyDRx6YitJCqsgUVYPoLihCRr2tWcpD2qM9a",
+        "token_address": "4eaZ3hJhqxzih7aYT9Bif2hgb86rBa4235BHvuWtc5Xn",
+        "entry_price_usd": 8.449354530964094e-06,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +18.7%",
+          "1h +18.7%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 14242.3912,
+        "age_minutes": 1.9,
+        "status": "open",
+        "current_price_usd": 8.449354530964094e-06,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
     "neu": []
   },
   "geschlossen": {
