@@ -1,65 +1,11 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 572,
-  "last_scan": "2026-12-30T16:33:53.641142+00:00",
+  "scans": 573,
+  "last_scan": "2026-12-30T22:30:08.856080+00:00",
   "offen": {
-    "kontrolle": [
-      {
-        "id": "KON-1230-163353-Māo",
-        "arm": "kontrolle",
-        "scan_idx": 571,
-        "opened_ts": "2026-12-30T16:33:53.641142+00:00",
-        "symbol": "Māo",
-        "pool_address": "3A8sZ1G5n8L7T4DYjbrjadvVydq1yXc5M3YMcLn9bN5d",
-        "token_address": "HUZWWBgsGHdXft7caxHQ3QyHrzBZYb5qgToiLtAjLiS7",
-        "entry_price_usd": 2.0199287531743807e-05,
-        "score": 8,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +12.9%",
-          "1h +12.9%",
-          "Buy-Ratio 65%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 37907.8409,
-        "age_minutes": 2.6,
-        "status": "open",
-        "current_price_usd": 2.0199287531743807e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
-    "alt": [
-      {
-        "id": "ALT-1230-163353-HANDS",
-        "arm": "alt",
-        "scan_idx": 571,
-        "opened_ts": "2026-12-30T16:33:53.641142+00:00",
-        "symbol": "HANDS",
-        "pool_address": "DNaPmHb2fAWUJoEG8BApFmcdew2P96vr7A9UVbMjyv6i",
-        "token_address": "Fnh3S5ZrriTVeem3CyNTN5TdQJoTjcEwCADUhuGbSGhf",
-        "entry_price_usd": 1.18503316914948e-05,
-        "score": 8,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +17.1%",
-          "1h +17.1%",
-          "Buy-Ratio 76%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 21300.2503,
-        "age_minutes": 2.5,
-        "status": "open",
-        "current_price_usd": 1.18503316914948e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
+    "kontrolle": [],
+    "alt": [],
     "neu": [
       {
         "id": "NEU-1230-163353-UNICVAC",
@@ -81,10 +27,10 @@
         "liquidity_usd": 12980.5756,
         "age_minutes": 2.5,
         "status": "open",
-        "current_price_usd": 4.3595493158175794e-05,
-        "pnl_pct": 0.0,
+        "current_price_usd": 4.65046409022326e-05,
+        "pnl_pct": 6.67,
         "unknown_strikes": 0,
-        "letzte_pruefung": null,
+        "letzte_pruefung": "2026-12-30T22:30:03.088269+00:00",
         "v2_score": 4,
         "v2_warum": [
           "Twitter vorhanden",
@@ -98,7 +44,8 @@
           "telegram": false,
           "creator_haelt": false,
           "risiko_score": 34
-        }
+        },
+        "liquidity_usd_jetzt": 14163.4675
       }
     ]
   },
@@ -14753,6 +14700,35 @@
         "liquidity_usd_jetzt": 1.037629865e-05,
         "closed_ts": "2026-12-30T08:40:34.596464+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 27796 $) — kein Ausstieg. Schein-PnL waere -59.1% gewesen."
+      },
+      {
+        "id": "KON-1230-163353-Māo",
+        "arm": "kontrolle",
+        "scan_idx": 571,
+        "opened_ts": "2026-12-30T16:33:53.641142+00:00",
+        "symbol": "Māo",
+        "pool_address": "3A8sZ1G5n8L7T4DYjbrjadvVydq1yXc5M3YMcLn9bN5d",
+        "token_address": "HUZWWBgsGHdXft7caxHQ3QyHrzBZYb5qgToiLtAjLiS7",
+        "entry_price_usd": 2.0199287531743807e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +12.9%",
+          "1h +12.9%",
+          "Buy-Ratio 65%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 37907.8409,
+        "age_minutes": 2.6,
+        "status": "rug",
+        "current_price_usd": 2.2857333725091463e-07,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-30T22:30:03.088269+00:00",
+        "liquidity_usd_jetzt": 0.3305,
+        "closed_ts": "2026-12-30T22:30:03.088269+00:00",
+        "close_reason": "Liquiditaet 0.33 $ (Start 37908 $) — kein Ausstieg. Schein-PnL waere -98.9% gewesen."
       }
     ],
     "alt": [
@@ -30092,6 +30068,35 @@
         "liquidity_usd_jetzt": 0.000143017109351129,
         "closed_ts": "2026-12-30T08:40:34.596464+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 14242 $) — kein Ausstieg. Schein-PnL waere +29.7% gewesen."
+      },
+      {
+        "id": "ALT-1230-163353-HANDS",
+        "arm": "alt",
+        "scan_idx": 571,
+        "opened_ts": "2026-12-30T16:33:53.641142+00:00",
+        "symbol": "HANDS",
+        "pool_address": "DNaPmHb2fAWUJoEG8BApFmcdew2P96vr7A9UVbMjyv6i",
+        "token_address": "Fnh3S5ZrriTVeem3CyNTN5TdQJoTjcEwCADUhuGbSGhf",
+        "entry_price_usd": 1.18503316914948e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +17.1%",
+          "1h +17.1%",
+          "Buy-Ratio 76%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 21300.2503,
+        "age_minutes": 2.5,
+        "status": "rug",
+        "current_price_usd": 1.7474919361599635e-05,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-30T22:30:03.088269+00:00",
+        "liquidity_usd_jetzt": 0.012,
+        "closed_ts": "2026-12-30T22:30:03.088269+00:00",
+        "close_reason": "Liquiditaet 0.01 $ (Start 21300 $) — kein Ausstieg. Schein-PnL waere +47.5% gewesen."
       }
     ],
     "neu": [
