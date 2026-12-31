@@ -1,8 +1,8 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 576,
-  "last_scan": "2026-12-31T18:13:54.449311+00:00",
+  "scans": 577,
+  "last_scan": "2026-12-31T23:46:33.186102+00:00",
   "offen": {
     "kontrolle": [
       {
@@ -27,37 +27,11 @@
         "status": "open",
         "current_price_usd": 0.0001367554750607404,
         "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
+        "unknown_strikes": 1,
+        "letzte_pruefung": "2026-12-31T23:46:03.618046+00:00"
       }
     ],
-    "alt": [
-      {
-        "id": "ALT-1231-181354-RSI",
-        "arm": "alt",
-        "scan_idx": 575,
-        "opened_ts": "2026-12-31T18:13:54.449311+00:00",
-        "symbol": "RSI",
-        "pool_address": "5yHkg3WtP2QXhpKcD2fX9V4KcKJPW6QXC7FHnxBz1XTW",
-        "token_address": "2Phzcm3WDVkLujAukN7a2RCpgxJqyZa7VHw1EL6FnBFR",
-        "entry_price_usd": 9.956144694644408e-06,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +209.2%",
-          "1h +209.2%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 4461.3691,
-        "age_minutes": 2.8,
-        "status": "open",
-        "current_price_usd": 9.956144694644408e-06,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null
-      }
-    ],
+    "alt": [],
     "neu": [
       {
         "id": "NEU-1231-181354-SUIT",
@@ -81,8 +55,8 @@
         "status": "open",
         "current_price_usd": 3.754185417015379e-05,
         "pnl_pct": 0.0,
-        "unknown_strikes": 0,
-        "letzte_pruefung": null,
+        "unknown_strikes": 1,
+        "letzte_pruefung": "2026-12-31T23:46:03.618046+00:00",
         "v2_score": 7,
         "v2_warum": [
           "Twitter vorhanden",
@@ -30204,6 +30178,34 @@
         "liquidity_usd_jetzt": 26503.6596,
         "closed_ts": "2026-12-31T10:38:35.175522+00:00",
         "close_reason": "Take-Profit erreicht (roh +28.5%)"
+      },
+      {
+        "id": "ALT-1231-181354-RSI",
+        "arm": "alt",
+        "scan_idx": 575,
+        "opened_ts": "2026-12-31T18:13:54.449311+00:00",
+        "symbol": "RSI",
+        "pool_address": "5yHkg3WtP2QXhpKcD2fX9V4KcKJPW6QXC7FHnxBz1XTW",
+        "token_address": "2Phzcm3WDVkLujAukN7a2RCpgxJqyZa7VHw1EL6FnBFR",
+        "entry_price_usd": 9.956144694644408e-06,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +209.2%",
+          "1h +209.2%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 4461.3691,
+        "age_minutes": 2.8,
+        "status": "sl",
+        "current_price_usd": 1.8984442642673485e-06,
+        "pnl_pct": -15.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2026-12-31T23:46:03.618046+00:00",
+        "liquidity_usd_jetzt": 1496.6524,
+        "closed_ts": "2026-12-31T23:46:03.618046+00:00",
+        "close_reason": "Stop-Loss erreicht (roh -80.9%)"
       }
     ],
     "neu": [
