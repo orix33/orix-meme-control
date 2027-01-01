@@ -1,79 +1,12 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 577,
-  "last_scan": "2026-12-31T23:46:33.186102+00:00",
+  "scans": 578,
+  "last_scan": "2027-01-01T04:05:08.739666+00:00",
   "offen": {
-    "kontrolle": [
-      {
-        "id": "KON-1231-181354-GPAD",
-        "arm": "kontrolle",
-        "scan_idx": 575,
-        "opened_ts": "2026-12-31T18:13:54.449311+00:00",
-        "symbol": "GPAD",
-        "pool_address": "4SA8QAY356Q17znX7HNEXrU11vvUMWd8K8bDVctdF3dM",
-        "token_address": "3p9sfTAkk6yGR7bZQdK3xzKP2nW7NPX3ZqqsG4mKtqbz",
-        "entry_price_usd": 0.0001367554750607404,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +72.9%",
-          "1h +72.9%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 17122.5233,
-        "age_minutes": 1.7,
-        "status": "open",
-        "current_price_usd": 0.0001367554750607404,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 1,
-        "letzte_pruefung": "2026-12-31T23:46:03.618046+00:00"
-      }
-    ],
+    "kontrolle": [],
     "alt": [],
-    "neu": [
-      {
-        "id": "NEU-1231-181354-SUIT",
-        "arm": "neu",
-        "scan_idx": 575,
-        "opened_ts": "2026-12-31T18:13:54.449311+00:00",
-        "symbol": "SUIT",
-        "pool_address": "FVzoov22qkxv2a8MYQKfjC2k9wbnP4F6AX341ET2k5Z",
-        "token_address": "4jFvxRyzL6AKjXe1fZUJz5gCDbbx3D4tXVFqXP85ERcc",
-        "entry_price_usd": 3.754185417015379e-05,
-        "score": 7,
-        "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +23.3%",
-          "1h +23.3%",
-          "Liquiditäts-Sweet-Spot"
-        ],
-        "liquidity_usd": 12428.0822,
-        "age_minutes": 2.1,
-        "status": "open",
-        "current_price_usd": 3.754185417015379e-05,
-        "pnl_pct": 0.0,
-        "unknown_strikes": 1,
-        "letzte_pruefung": "2026-12-31T23:46:03.618046+00:00",
-        "v2_score": 7,
-        "v2_warum": [
-          "Twitter vorhanden",
-          "Website vorhanden",
-          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
-          "199 Halter — viel fuer einen jungen Pool",
-          "RugCheck-Risiko 52 (hoch)"
-        ],
-        "v2_signale": {
-          "top10_pct": 98.66,
-          "halter": 199,
-          "telegram": false,
-          "creator_haelt": true,
-          "risiko_score": 52
-        }
-      }
-    ]
+    "neu": []
   },
   "geschlossen": {
     "kontrolle": [
@@ -14781,6 +14714,34 @@
         "liquidity_usd_jetzt": 0.0364,
         "closed_ts": "2026-12-31T10:38:35.175522+00:00",
         "close_reason": "Liquiditaet 0.04 $ (Start 1103102 $) — kein Ausstieg. Schein-PnL waere +1.3% gewesen."
+      },
+      {
+        "id": "KON-1231-181354-GPAD",
+        "arm": "kontrolle",
+        "scan_idx": 575,
+        "opened_ts": "2026-12-31T18:13:54.449311+00:00",
+        "symbol": "GPAD",
+        "pool_address": "4SA8QAY356Q17znX7HNEXrU11vvUMWd8K8bDVctdF3dM",
+        "token_address": "3p9sfTAkk6yGR7bZQdK3xzKP2nW7NPX3ZqqsG4mKtqbz",
+        "entry_price_usd": 0.0001367554750607404,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +72.9%",
+          "1h +72.9%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 17122.5233,
+        "age_minutes": 1.7,
+        "status": "rug",
+        "current_price_usd": 0.00013535853118811625,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2027-01-01T04:05:05.720892+00:00",
+        "liquidity_usd_jetzt": 0.001914974217,
+        "closed_ts": "2027-01-01T04:05:05.720892+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 17123 $) — kein Ausstieg. Schein-PnL waere -1.0% gewesen."
       }
     ],
     "alt": [
@@ -45746,6 +45707,49 @@
         "liquidity_usd_jetzt": 13853.4157,
         "closed_ts": "2026-12-31T10:38:35.175522+00:00",
         "close_reason": "Stop-Loss erreicht (roh -43.3%)"
+      },
+      {
+        "id": "NEU-1231-181354-SUIT",
+        "arm": "neu",
+        "scan_idx": 575,
+        "opened_ts": "2026-12-31T18:13:54.449311+00:00",
+        "symbol": "SUIT",
+        "pool_address": "FVzoov22qkxv2a8MYQKfjC2k9wbnP4F6AX341ET2k5Z",
+        "token_address": "4jFvxRyzL6AKjXe1fZUJz5gCDbbx3D4tXVFqXP85ERcc",
+        "entry_price_usd": 3.754185417015379e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +23.3%",
+          "1h +23.3%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 12428.0822,
+        "age_minutes": 2.1,
+        "status": "rug",
+        "current_price_usd": 0.00021570966581838287,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2027-01-01T04:05:05.720892+00:00",
+        "v2_score": 7,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Creator haelt eigene Token (Stellvertreter fuer Self-Buy)",
+          "199 Halter — viel fuer einen jungen Pool",
+          "RugCheck-Risiko 52 (hoch)"
+        ],
+        "v2_signale": {
+          "top10_pct": 98.66,
+          "halter": 199,
+          "telegram": false,
+          "creator_haelt": true,
+          "risiko_score": 52
+        },
+        "liquidity_usd_jetzt": 0.001848455997,
+        "closed_ts": "2027-01-01T04:05:05.720892+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 12428 $) — kein Ausstieg. Schein-PnL waere +474.6% gewesen."
       }
     ]
   }
