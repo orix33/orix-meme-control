@@ -1,32 +1,27 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 579,
-  "last_scan": "2027-01-01T12:39:34.153100+00:00",
+  "scans": 580,
+  "last_scan": "2027-01-01T20:31:01.188503+00:00",
   "offen": {
     "kontrolle": [
       {
-        "id": "KON-0101-123934-CHATDET",
+        "id": "KON-0101-203101-Opium",
         "arm": "kontrolle",
-        "scan_idx": 578,
-        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
-        "symbol": "CHATDET",
-        "pool_address": "F31FeTzNB2vP7BcV5bMGRSq7qhRc3SAr3CgVeuEE4fR5",
-        "token_address": "HjADLcDgNKqydbnoUjWmNyr4AHtcbxE2WMiQEo2rpump",
-        "entry_price_usd": 1.769430487725126e-05,
-        "score": 8,
+        "scan_idx": 579,
+        "opened_ts": "2027-01-01T20:31:01.188503+00:00",
+        "symbol": "Opium",
+        "pool_address": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
+        "token_address": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+        "entry_price_usd": 0.00012857777374566636,
+        "score": 1,
         "signals": [
-          "Alter<1h",
-          "Volumen-Beschleunigung",
-          "5m +37.8%",
-          "1h +37.8%",
-          "Buy-Ratio 69%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 28018.957,
-        "age_minutes": 1.8,
+        "liquidity_usd": 26363.304,
+        "age_minutes": 538.8,
         "status": "open",
-        "current_price_usd": 1.769430487725126e-05,
+        "current_price_usd": 0.00012857777374566636,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
@@ -34,26 +29,26 @@
     ],
     "alt": [
       {
-        "id": "ALT-0101-123934-DIABLO",
+        "id": "ALT-0101-203101-POOP",
         "arm": "alt",
-        "scan_idx": 578,
-        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
-        "symbol": "DIABLO",
-        "pool_address": "8TzTGju5UwyK5CCf9aLSCMjFjaAeNre9mzNafAiR5mg2",
-        "token_address": "AutAf17VDNcgjmgFdY8U6boRz8g3XaHkYK6Vjeo7jMWL",
-        "entry_price_usd": 1.0891225702402219e-05,
+        "scan_idx": 579,
+        "opened_ts": "2027-01-01T20:31:01.188503+00:00",
+        "symbol": "POOP",
+        "pool_address": "GXBjcPokKefPiE95jqDQE2BnfdiQRAN9hCQ9sdAAbA3X",
+        "token_address": "4YUoNgm6WQs57K3BduLEaoLAJkYYZfCrNEmBCKEX5qr9",
+        "entry_price_usd": 4.059225539047041e-05,
         "score": 7,
         "signals": [
           "Alter<1h",
           "Volumen-Beschleunigung",
-          "5m +73.2%",
-          "1h +73.2%",
+          "5m +34.6%",
+          "1h +34.6%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 15348.9946,
-        "age_minutes": 2.6,
+        "liquidity_usd": 14254.013,
+        "age_minutes": 2.3,
         "status": "open",
-        "current_price_usd": 1.0891225702402219e-05,
+        "current_price_usd": 4.059225539047041e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null
@@ -61,37 +56,36 @@
     ],
     "neu": [
       {
-        "id": "NEU-0101-123934-MARGARET",
+        "id": "NEU-0101-203101-FART",
         "arm": "neu",
-        "scan_idx": 578,
-        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
-        "symbol": "MARGARET",
-        "pool_address": "J81fjAHABpapDEUAGqxj1PhwZY3vKzR4pR9Ba2svwRBA",
-        "token_address": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
-        "entry_price_usd": 0.00010037049823461618,
-        "score": 2,
+        "scan_idx": 579,
+        "opened_ts": "2027-01-01T20:31:01.188503+00:00",
+        "symbol": "FART",
+        "pool_address": "7qLbSHWB7qfRVPxJBYffyg4EQ6QDhVqiY2XPQHpHq1Mj",
+        "token_address": "EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe",
+        "entry_price_usd": 6.62222489202483e-05,
+        "score": 1,
         "signals": [
-          "1h +44.9%",
           "Liquiditäts-Sweet-Spot"
         ],
-        "liquidity_usd": 21313.0273,
-        "age_minutes": 384.6,
+        "liquidity_usd": 17439.0647,
+        "age_minutes": 642.4,
         "status": "open",
-        "current_price_usd": 0.00010037049823461618,
+        "current_price_usd": 6.62222489202483e-05,
         "pnl_pct": 0.0,
         "unknown_strikes": 0,
         "letzte_pruefung": null,
-        "v2_score": 6,
+        "v2_score": 4,
         "v2_warum": [
           "Twitter vorhanden",
           "Website vorhanden",
-          "Top-10 nur 33 % bei reifem Token",
-          "61037 Halter",
-          "9 Insider-Netzwerke"
+          "Top-10 35 %",
+          "71055 Halter",
+          "10 Insider-Netzwerke"
         ],
         "v2_signale": {
-          "top10_pct": 32.83,
-          "halter": 61037,
+          "top10_pct": 35.49,
+          "halter": 71055,
           "telegram": false,
           "creator_haelt": false,
           "risiko_score": 1
@@ -14833,6 +14827,35 @@
         "liquidity_usd_jetzt": 0.001914974217,
         "closed_ts": "2027-01-01T04:05:05.720892+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 17123 $) — kein Ausstieg. Schein-PnL waere -1.0% gewesen."
+      },
+      {
+        "id": "KON-0101-123934-CHATDET",
+        "arm": "kontrolle",
+        "scan_idx": 578,
+        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
+        "symbol": "CHATDET",
+        "pool_address": "F31FeTzNB2vP7BcV5bMGRSq7qhRc3SAr3CgVeuEE4fR5",
+        "token_address": "HjADLcDgNKqydbnoUjWmNyr4AHtcbxE2WMiQEo2rpump",
+        "entry_price_usd": 1.769430487725126e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +37.8%",
+          "1h +37.8%",
+          "Buy-Ratio 69%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 28018.957,
+        "age_minutes": 1.8,
+        "status": "rug",
+        "current_price_usd": 4.320397736845402e-06,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2027-01-01T20:30:55.711425+00:00",
+        "liquidity_usd_jetzt": 0.001755532317,
+        "closed_ts": "2027-01-01T20:30:55.711425+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 28019 $) — kein Ausstieg. Schein-PnL waere -75.6% gewesen."
       }
     ],
     "alt": [
@@ -30258,6 +30281,34 @@
         "liquidity_usd_jetzt": 1496.6524,
         "closed_ts": "2026-12-31T23:46:03.618046+00:00",
         "close_reason": "Stop-Loss erreicht (roh -80.9%)"
+      },
+      {
+        "id": "ALT-0101-123934-DIABLO",
+        "arm": "alt",
+        "scan_idx": 578,
+        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
+        "symbol": "DIABLO",
+        "pool_address": "8TzTGju5UwyK5CCf9aLSCMjFjaAeNre9mzNafAiR5mg2",
+        "token_address": "AutAf17VDNcgjmgFdY8U6boRz8g3XaHkYK6Vjeo7jMWL",
+        "entry_price_usd": 1.0891225702402219e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +73.2%",
+          "1h +73.2%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 15348.9946,
+        "age_minutes": 2.6,
+        "status": "rug",
+        "current_price_usd": 1.9178203665717834e-05,
+        "pnl_pct": -100.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2027-01-01T20:30:55.711425+00:00",
+        "liquidity_usd_jetzt": 0.0002939049487,
+        "closed_ts": "2027-01-01T20:30:55.711425+00:00",
+        "close_reason": "Liquiditaet 0.00 $ (Start 15349 $) — kein Ausstieg. Schein-PnL waere +76.1% gewesen."
       }
     ],
     "neu": [
@@ -45841,6 +45892,46 @@
         "liquidity_usd_jetzt": 0.001848455997,
         "closed_ts": "2027-01-01T04:05:05.720892+00:00",
         "close_reason": "Liquiditaet 0.00 $ (Start 12428 $) — kein Ausstieg. Schein-PnL waere +474.6% gewesen."
+      },
+      {
+        "id": "NEU-0101-123934-MARGARET",
+        "arm": "neu",
+        "scan_idx": 578,
+        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
+        "symbol": "MARGARET",
+        "pool_address": "J81fjAHABpapDEUAGqxj1PhwZY3vKzR4pR9Ba2svwRBA",
+        "token_address": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+        "entry_price_usd": 0.00010037049823461618,
+        "score": 2,
+        "signals": [
+          "1h +44.9%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 21313.0273,
+        "age_minutes": 384.6,
+        "status": "expired",
+        "current_price_usd": 9.895652393389684e-05,
+        "pnl_pct": -1.41,
+        "unknown_strikes": 0,
+        "letzte_pruefung": "2027-01-01T20:30:55.711425+00:00",
+        "v2_score": 6,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Top-10 nur 33 % bei reifem Token",
+          "61037 Halter",
+          "9 Insider-Netzwerke"
+        ],
+        "v2_signale": {
+          "top10_pct": 32.83,
+          "halter": 61037,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        },
+        "liquidity_usd_jetzt": 23091.4126,
+        "closed_ts": "2027-01-01T20:30:55.711425+00:00",
+        "close_reason": "Horizont erreicht (471 min)"
       }
     ]
   }
