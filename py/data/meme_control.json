@@ -1,12 +1,103 @@
 {
   "version": 1,
   "erstellt": "2026-08-31T17:01:37.667103+00:00",
-  "scans": 578,
-  "last_scan": "2027-01-01T04:05:08.739666+00:00",
+  "scans": 579,
+  "last_scan": "2027-01-01T12:39:34.153100+00:00",
   "offen": {
-    "kontrolle": [],
-    "alt": [],
-    "neu": []
+    "kontrolle": [
+      {
+        "id": "KON-0101-123934-CHATDET",
+        "arm": "kontrolle",
+        "scan_idx": 578,
+        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
+        "symbol": "CHATDET",
+        "pool_address": "F31FeTzNB2vP7BcV5bMGRSq7qhRc3SAr3CgVeuEE4fR5",
+        "token_address": "HjADLcDgNKqydbnoUjWmNyr4AHtcbxE2WMiQEo2rpump",
+        "entry_price_usd": 1.769430487725126e-05,
+        "score": 8,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +37.8%",
+          "1h +37.8%",
+          "Buy-Ratio 69%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 28018.957,
+        "age_minutes": 1.8,
+        "status": "open",
+        "current_price_usd": 1.769430487725126e-05,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "alt": [
+      {
+        "id": "ALT-0101-123934-DIABLO",
+        "arm": "alt",
+        "scan_idx": 578,
+        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
+        "symbol": "DIABLO",
+        "pool_address": "8TzTGju5UwyK5CCf9aLSCMjFjaAeNre9mzNafAiR5mg2",
+        "token_address": "AutAf17VDNcgjmgFdY8U6boRz8g3XaHkYK6Vjeo7jMWL",
+        "entry_price_usd": 1.0891225702402219e-05,
+        "score": 7,
+        "signals": [
+          "Alter<1h",
+          "Volumen-Beschleunigung",
+          "5m +73.2%",
+          "1h +73.2%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 15348.9946,
+        "age_minutes": 2.6,
+        "status": "open",
+        "current_price_usd": 1.0891225702402219e-05,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null
+      }
+    ],
+    "neu": [
+      {
+        "id": "NEU-0101-123934-MARGARET",
+        "arm": "neu",
+        "scan_idx": 578,
+        "opened_ts": "2027-01-01T12:39:34.153100+00:00",
+        "symbol": "MARGARET",
+        "pool_address": "J81fjAHABpapDEUAGqxj1PhwZY3vKzR4pR9Ba2svwRBA",
+        "token_address": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+        "entry_price_usd": 0.00010037049823461618,
+        "score": 2,
+        "signals": [
+          "1h +44.9%",
+          "Liquiditäts-Sweet-Spot"
+        ],
+        "liquidity_usd": 21313.0273,
+        "age_minutes": 384.6,
+        "status": "open",
+        "current_price_usd": 0.00010037049823461618,
+        "pnl_pct": 0.0,
+        "unknown_strikes": 0,
+        "letzte_pruefung": null,
+        "v2_score": 6,
+        "v2_warum": [
+          "Twitter vorhanden",
+          "Website vorhanden",
+          "Top-10 nur 33 % bei reifem Token",
+          "61037 Halter",
+          "9 Insider-Netzwerke"
+        ],
+        "v2_signale": {
+          "top10_pct": 32.83,
+          "halter": 61037,
+          "telegram": false,
+          "creator_haelt": false,
+          "risiko_score": 1
+        }
+      }
+    ]
   },
   "geschlossen": {
     "kontrolle": [
